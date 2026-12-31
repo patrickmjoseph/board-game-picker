@@ -7,7 +7,7 @@
     "maxPlayers": 7,
     "length": 30,
     "weight": 2.3146,
-    "rating": 7.65844,
+    "rating": 7.65845,
     "bestPlayers": [
       4,
       5
@@ -47,8 +47,8 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 30,
-    "weight": 2.226,
-    "rating": 8.07107,
+    "weight": 2.2256,
+    "rating": 8.07103,
     "bestPlayers": [
       2,
       2
@@ -125,14 +125,14 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.9512,
-    "rating": 8.00093,
+    "rating": 8.00021,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/i3YeleJsNmnvcKdwgW3TKA__small/img/PnqlbLRuC-3OB7dWtElkQkhLdxg=/fit-in/200x150/filters:strip_icc()/pic8030666.jpg",
     "type": "comp",
     "description": "In Ada's Dream, work with Ada Lovelace to help build the first computer, fulfilling her dream in this alternate history Euro Game. In the summer of 1843, Ada Lovelace wrote to her friend Charles Babbage asking him to…",
-    "rank": 1612,
+    "rank": 1611,
     "mechanics": [
       "Dice Rolling",
       "Hand Management",
@@ -154,14 +154,14 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 3.0923,
-    "rating": 7.52921,
+    "rating": 7.52919,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/wyNR4X7nbxtoa1EWv0LBbQ__small/img/h5oJwWnvSZ0hvbj2OO7k9PJyQBw=/fit-in/200x150/filters:strip_icc()/pic5972496.jpg",
     "type": "comp",
     "description": "When the cosmos opens its doors, only the cleverest alliances rise to power. In the Silver Crescent, stars are not just lights in the sky — they’re frontiers teeming with unclaimed worlds, ancient relics, and…",
-    "rank": 1697,
+    "rank": 1698,
     "mechanics": [
       "Action Drafting",
       "Action Points",
@@ -187,7 +187,7 @@
     "maxPlayers": 6,
     "length": 60,
     "weight": 2.96,
-    "rating": 7.66003,
+    "rating": 7.66207,
     "bestPlayers": [
       4,
       5
@@ -195,7 +195,7 @@
     "thumbnail": "https://cf.geekdo-images.com/lOAQZiOPkdU2Zd4j1XykMw__small/img/MC2sghIhtPhv9ze4WuPu2o3ll30=/fit-in/200x150/filters:strip_icc()/pic7614397.jpg",
     "type": "comp",
     "description": "Age of Rail: South Africa, title #4 in the \"Iron Rail\" series by Capstone Games, is a new version of 2011's South African Railroads, which was an extensive re-development of Pampas Railroads' sister game, Veld…",
-    "rank": 3411,
+    "rank": 3404,
     "mechanics": [
       "Action Drafting",
       "Alliances",
@@ -217,14 +217,14 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.2941,
-    "rating": 7.2201,
+    "rating": 7.22004,
     "bestPlayers": [
       6
     ],
     "thumbnail": "https://cf.geekdo-images.com/q5-3hPj2OEQhN16hqisoyg__small/img/Jl_vjuGtXqEeWXAmWhrLwvBxJ7c=/fit-in/200x150/filters:strip_icc()/pic8600231.jpg",
     "type": "coop",
     "description": "Whodunnit? In Alibis, a suspicious lineup of supervillains lies before you and your team, and you’re tasked with finding the true criminal. To start the game, you’re secretly given information about two innocent…",
-    "rank": 3142,
+    "rank": 3141,
     "mechanics": [
       "Cooperative Game",
       "Deduction",
@@ -273,7 +273,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.967,
-    "rating": 7.4276,
+    "rating": 7.42759,
     "bestPlayers": [
       4
     ],
@@ -306,7 +306,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.9975,
-    "rating": 8.03377,
+    "rating": 8.03366,
     "bestPlayers": [
       3
     ],
@@ -342,8 +342,8 @@
     "minPlayers": 2,
     "maxPlayers": 5,
     "length": 160,
-    "weight": 3.7515,
-    "rating": 8.21937,
+    "weight": 3.7493,
+    "rating": 8.21964,
     "bestPlayers": [
       3
     ],
@@ -379,7 +379,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.1284,
-    "rating": 7.68687,
+    "rating": 7.68676,
     "bestPlayers": [
       3
     ],
@@ -425,7 +425,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.7105,
-    "rating": 7.78515,
+    "rating": 7.77865,
     "bestPlayers": [
       1,
       3,
@@ -460,7 +460,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 3.0297,
-    "rating": 7.63741,
+    "rating": 7.63726,
     "bestPlayers": [
       3,
       5
@@ -500,7 +500,7 @@
     "thumbnail": "https://cf.geekdo-images.com/JyJ-FixOIyxKW0nEQMxNGw__small/img/VcBeYwkbb3Ha8sMbDzpEHBaeHLA=/fit-in/200x150/filters:strip_icc()/pic8927686.png",
     "type": "comp",
     "description": "In Aqua Garden, you're the owner of an aquarium and want to stock its six tanks with a variety of sea life, but you have a limited amount of funds and only one employee on hand to place the fish in the tanks. Do your…",
-    "rank": 2452,
+    "rank": 2453,
     "mechanics": [
       "Set Collection",
       "Turn Order: Time Track"
@@ -518,7 +518,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 3.6892,
-    "rating": 7.50913,
+    "rating": 7.50885,
     "bestPlayers": [
       2,
       3
@@ -549,8 +549,8 @@
     "minPlayers": 1,
     "maxPlayers": 5,
     "length": 80,
-    "weight": 2.7592,
-    "rating": 7.69877,
+    "weight": 2.7596,
+    "rating": 7.69887,
     "bestPlayers": [
       4
     ],
@@ -589,7 +589,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 3.7983,
-    "rating": 8.5383,
+    "rating": 8.5385,
     "bestPlayers": [
       2
     ],
@@ -631,7 +631,7 @@
     "maxPlayers": 5,
     "length": 75,
     "weight": 2.8438,
-    "rating": 7.19494,
+    "rating": 7.19402,
     "bestPlayers": [
       3,
       4
@@ -639,7 +639,7 @@
     "thumbnail": "https://cf.geekdo-images.com/KnXlq6lwaEa64BOdjqc-IA__small/img/Z9DmbNex_UWk0PI-gakcpEAAcD0=/fit-in/200x150/filters:strip_icc()/pic4226421.jpg",
     "type": "coop",
     "description": "Europa, Jupiter's moon. Deep beneath the crust, the oceans are teeming with alien sea life. Shellfish, plants, corals, arthropods, even strange fish and larger sea creatures populate a wide-ranging interconnected web of…",
-    "rank": 1726,
+    "rank": 1727,
     "mechanics": [
       "Auction / Bidding",
       "Dice Rolling",
@@ -670,7 +670,7 @@
     "thumbnail": "https://cf.geekdo-images.com/nMZ92-P3tE3PeLjTbYiuLQ__small/img/7dJhYksInff5hoYBEpObfCU4BlE=/fit-in/200x150/filters:strip_icc()/pic9513886.png",
     "type": "comp",
     "description": "Assemble! is a fast-paced, team-building card game where players take on the role of a strategist assembling the ultimate team of heroes inspired by classic archetypes across fandom. From fearless leaders to brilliant…",
-    "rank": 22893,
+    "rank": 22898,
     "mechanics": [
       "Hand Management",
       "Open Drafting",
@@ -692,14 +692,14 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 2.0455,
-    "rating": 6.91164,
+    "rating": 6.90889,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/1MRtI2kpEGUanQQ246p-nw__small/img/s2g-SiVESSnC1qt_GGTgTkf2c5U=/fit-in/200x150/filters:strip_icc()/pic7439092.jpg",
     "type": "comp",
     "description": "After years of experimentation in your shared laboratory, you and your fellow alchemists have just successfully transmuted common metals into gold! Now all that's left is to perfect the formula, repeating the…",
-    "rank": 3800,
+    "rank": 3805,
     "mechanics": [
       "Auction / Bidding",
       "Team-Based Game",
@@ -724,7 +724,7 @@
     "thumbnail": "https://cf.geekdo-images.com/rEHUfF9UeA6lY6EvRLgBIg__small/img/bC-yDhhzNaeqjPdV9PHBocfUpK0=/fit-in/200x150/filters:strip_icc()/pic6447828.jpg",
     "type": "comp",
     "description": "Autobahn is an economic strategy game about the building of the German motorway system over three periods of time spanning from the end of World War II to the present day. At the end of the second period (in 1990), the…",
-    "rank": 2299,
+    "rank": 2300,
     "mechanics": [
       "Hand Management",
       "Network and Route Building",
@@ -745,8 +745,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 90,
-    "weight": 3.2794,
-    "rating": 7.83846,
+    "weight": 3.2754,
+    "rating": 7.83623,
     "bestPlayers": [
       3,
       4
@@ -778,8 +778,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 45,
-    "weight": 1.7746,
-    "rating": 7.70704,
+    "weight": 1.7744,
+    "rating": 7.70706,
     "bestPlayers": [
       2
     ],
@@ -810,14 +810,14 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 2,
-    "rating": 7.3582,
+    "rating": 7.35644,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/3HmXvFBVX75UUhIvoiG7nQ__small/img/D83nSVU_83f4GgzlnhaE0niwd1k=/fit-in/200x150/filters:strip_icc()/pic9089680.png",
     "type": "comp",
     "description": "The Lung Mei, or dragon paths, are lines of energy that cover the Earth. They are derived from the Four Auspicious Beasts: the Azure Dragon of the East, the Vermilion Bird of the South, the White Tiger of the West, and…",
-    "rank": 3935,
+    "rank": 3931,
     "mechanics": [
       "Area Majority / Influence",
       "Hand Management",
@@ -839,7 +839,7 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.2869,
-    "rating": 6.43328,
+    "rating": 6.43432,
     "bestPlayers": [
       3,
       4,
@@ -848,7 +848,7 @@
     "thumbnail": "https://cf.geekdo-images.com/1QjYPI4bXx4OUMJPlrsNBA__small/img/nC_gG-4CYy7VBfYez2qSfTkU2ik=/fit-in/200x150/filters:strip_icc()/pic2463443.jpg",
     "type": "comp",
     "description": "Bananagrams is a fast and fun word game that requires no pencil, paper or board, and the tiles come in a fabric banana-shaped carrying pouch. One hand can be played in as little as five minutes. Much like Pick Two!, but…",
-    "rank": 2159,
+    "rank": 2158,
     "mechanics": [
       "Race",
       "Real-Time",
@@ -876,7 +876,7 @@
     "thumbnail": "https://cf.geekdo-images.com/MukUiz5sha9lxdLWMVoFgQ__small/img/Y4SvFfAi9lOII7dCZZm85V5CjP8=/fit-in/200x150/filters:strip_icc()/pic2062142.jpg",
     "type": "teams",
     "description": "BANG!: The Walking Dead is a shoot 'em up card game based on BANG! in which factions from The Walking Dead face off in a battle to survive. Each player becomes a famous Walking Dead character while taking on the roles…",
-    "rank": 7409,
+    "rank": 7412,
     "mechanics": [
       "Hand Management",
       "Player Elimination",
@@ -899,7 +899,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.3525,
-    "rating": 7.70601,
+    "rating": 7.70625,
     "bestPlayers": [
       3
     ],
@@ -924,7 +924,7 @@
     "maxPlayers": 4,
     "length": 180,
     "weight": 4.1156,
-    "rating": 8.13081,
+    "rating": 8.13093,
     "bestPlayers": [
       4
     ],
@@ -958,14 +958,14 @@
     "maxPlayers": 2,
     "length": 15,
     "weight": 1,
-    "rating": 5.36174,
+    "rating": 5.36531,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/tuYBIwOlDCNMojpAeGhGFw__small/img/MlnavCuzTVctSgAbGNlMqAAYyCE=/fit-in/200x150/filters:strip_icc()/pic2180912.jpg",
     "type": "comp",
     "description": "Attack & defend to sink the enemy fleet! Find and sink your opponent's ships before they sink yours. Use shields to protect your fleet and special Power cards to improve your strategy. This is the \"lite\" version of the…",
-    "rank": 30895,
+    "rank": 30902,
     "mechanics": [
       "Hand Management"
     ],
@@ -982,7 +982,7 @@
     "maxPlayers": 6,
     "length": 60,
     "weight": 2.3362,
-    "rating": 7.26156,
+    "rating": 7.2627,
     "bestPlayers": [
       5
     ],
@@ -1015,7 +1015,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.1547,
-    "rating": 7.85693,
+    "rating": 7.85685,
     "bestPlayers": [
       3
     ],
@@ -1047,7 +1047,7 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 2,
-    "rating": 7.05722,
+    "rating": 7.05809,
     "bestPlayers": [
       3,
       4
@@ -1055,7 +1055,7 @@
     "thumbnail": "https://cf.geekdo-images.com/1hgmcVxQpqQbjGgANRFEbg__small/img/AogU9jCvICCxwcJV3iWjN0JHs5k=/fit-in/200x150/filters:strip_icc()/pic8898750.jpg",
     "type": "comp",
     "description": "Big Shot is an auction game in which a set of colored cubes is put up for auction each round based on a random die roll. Whoever wins the bid, places those cubes in areas on the game board. Once an area has seven cubes…",
-    "rank": 2717,
+    "rank": 2716,
     "mechanics": [
       "Area Majority / Influence",
       "Auction / Bidding",
@@ -1074,8 +1074,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.7673,
-    "rating": 7.76576,
+    "weight": 3.7678,
+    "rating": 7.76557,
     "bestPlayers": [
       3,
       4
@@ -1108,8 +1108,8 @@
     "minPlayers": 5,
     "maxPlayers": 21,
     "length": 120,
-    "weight": 3.0073,
-    "rating": 8.29552,
+    "weight": 3.0097,
+    "rating": 8.29426,
     "bestPlayers": [
       1,
       9,
@@ -1149,7 +1149,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.8806,
-    "rating": 7.88899,
+    "rating": 7.889,
     "bestPlayers": [
       4
     ],
@@ -1187,14 +1187,14 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 2.04,
-    "rating": 7.20156,
+    "rating": 7.20136,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/wFggDB9IbU47-drR4GUQBw__small/img/mSvWn1J5pCwZGLqeiCQkTC7W2U4=/fit-in/200x150/filters:strip_icc()/pic4122624.png",
     "type": "comp",
     "description": "Blue Lagoon is an area control and set collection game in which players manage a group of settlers spreading out over the islands of a newly discovered archipelago. The game is played over two phases (the exploration…",
-    "rank": 934,
+    "rank": 935,
     "mechanics": [
       "Area Majority / Influence",
       "Chaining",
@@ -1217,7 +1217,7 @@
     "maxPlayers": 7,
     "length": 45,
     "weight": 1.6667,
-    "rating": 7.0877,
+    "rating": 7.0879,
     "bestPlayers": [
       4,
       5
@@ -1248,7 +1248,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 2.0094,
-    "rating": 8.019,
+    "rating": 8.0187,
     "bestPlayers": [
       1,
       4
@@ -1279,14 +1279,14 @@
     "maxPlayers": 4,
     "length": 100,
     "weight": 3.6352,
-    "rating": 7.58778,
+    "rating": 7.58758,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/q9sYvC0Tt-1mEiuKnVTS4w__small/img/Vi9tZ60juVkTpNoUIdLFzW8N9Aw=/fit-in/200x150/filters:strip_icc()/pic5301335.jpg",
     "type": "comp",
     "description": "The bonfires are sources of light, energy and warmth created by the guardians of light in order to brighten the cities on the otherwise dark planet. The residents of the cities, however, took the bonfires for granted…",
-    "rank": 435,
+    "rank": 436,
     "mechanics": [
       "Contracts",
       "Market",
@@ -1307,8 +1307,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 160,
-    "weight": 3.8,
-    "rating": 7.59038,
+    "weight": 3.8006,
+    "rating": 7.59025,
     "bestPlayers": [
       3
     ],
@@ -1347,14 +1347,14 @@
     "maxPlayers": 2,
     "length": 30,
     "weight": 1.35,
-    "rating": 7.026,
+    "rating": 7.02589,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/LPZHyg3KP_JI0x5CRut9lQ__small/img/F1jYA7KSf96S5j7zRMD5t35GNb8=/fit-in/200x150/filters:strip_icc()/pic6643190.png",
     "type": "comp",
     "description": "A deceptively cute, deceivingly challenging abstract strategy game for two players. Every time you place a kitten on the bed, it goes “boop”. Which is to say that it pushes every other kitten next to it one space away.…",
-    "rank": 1320,
+    "rank": 1319,
     "mechanics": [
       "Grid Movement",
       "Pattern Building",
@@ -1375,8 +1375,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.8576,
-    "rating": 8.557,
+    "weight": 3.8577,
+    "rating": 8.55702,
     "bestPlayers": [
       3,
       4
@@ -1419,7 +1419,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.75,
-    "rating": 7.56199,
+    "rating": 7.56708,
     "bestPlayers": [
       1,
       4,
@@ -1428,7 +1428,7 @@
     "thumbnail": "https://cf.geekdo-images.com/cIlF4DxfLAtLUr6ZE-AYKA__small/img/B0r1VVhClhpwxoK_jtSL8u7nlhY=/fit-in/200x150/filters:strip_icc()/pic9503415.png",
     "type": "comp",
     "description": "From Roxley and Gavan Brown, co-designer of Brass: Birmingham, comes Brass: Pittsburgh, which allows you to re-experience the explosive late 19th-century industrial boom of America's Gilded Age in its northeastern…",
-    "rank": 4915,
+    "rank": 4914,
     "mechanics": [
       "Chaining",
       "Hand Management",
@@ -1457,7 +1457,7 @@
     "maxPlayers": 4,
     "length": 100,
     "weight": 3.0197,
-    "rating": 7.48793,
+    "rating": 7.48796,
     "bestPlayers": [
       4
     ],
@@ -1493,7 +1493,7 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.3333,
-    "rating": 6.68144,
+    "rating": 6.67296,
     "bestPlayers": [
       4,
       6
@@ -1501,7 +1501,7 @@
     "thumbnail": "https://cf.geekdo-images.com/CZKKeMBDeyPCRvFmOKsqKQ__small/img/JzxeNsSqDDQSrhWVdzxmfFX-wV4=/fit-in/200x150/filters:strip_icc()/pic9048844.png",
     "type": "teams",
     "description": "In Brick Like This!, players compete in teams to complete LEGO models as quickly as possible, with one teammate describing the model to another teammate who builds it. In Brick Like This!, teams of two, one Instructor…",
-    "rank": 5709,
+    "rank": 5720,
     "mechanics": [
       "Communication Limits",
       "Pattern Building",
@@ -1522,7 +1522,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.7539,
-    "rating": 7.42402,
+    "rating": 7.42398,
     "bestPlayers": [
       3,
       4
@@ -1551,7 +1551,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 3.3,
-    "rating": 7.89612,
+    "rating": 7.89698,
     "bestPlayers": [
       3,
       4
@@ -1559,7 +1559,7 @@
     "thumbnail": "https://cf.geekdo-images.com/xAcg8RtepjWfZYFcYk9uew__small/img/nt0V34WnMS35Ut8jOWnxw5plmPI=/fit-in/200x150/filters:strip_icc()/pic7543342.jpg",
     "type": "comp",
     "description": "This new edition of Bruxelles 1893 is completed with its Belle &Eacute;poque expansion, both offered in a single big box. Although it respects the spirit of the original game, this new version of Brussels 1893 has been…",
-    "rank": 1970,
+    "rank": 1971,
     "mechanics": [
       "Area Majority / Influence",
       "Auction / Bidding",
@@ -1586,7 +1586,7 @@
     "thumbnail": "https://cf.geekdo-images.com/lw7JsfCr0TvatjF6EeplWw__small/img/mD3jsWVV8E88r81uZicY6qhhB4Q=/fit-in/200x150/filters:strip_icc()/pic7055560.jpg",
     "type": "comp",
     "description": "In El Burro, you are developing a farm in Majorca and have to move your goods from your farm to the port of Palma. The game uses multi-purpose cards and dice-drafting as in La Granja, while also containing other…",
-    "rank": 4421,
+    "rank": 4419,
     "mechanics": [
       "Contracts",
       "Hand Management",
@@ -1610,7 +1610,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 1.3951,
-    "rating": 7.07359,
+    "rating": 7.07354,
     "bestPlayers": [
       1,
       4
@@ -1618,7 +1618,7 @@
     "thumbnail": "https://cf.geekdo-images.com/xm0CoWYr8kO0EaqlaVdVWQ__small/img/E1D7epB_ncyR4hbcToN_ZoaT5Dc=/fit-in/200x150/filters:strip_icc()/pic754318.jpg",
     "type": "comp",
     "description": "In Cabo, the goal is to minimize the total value of your cards; however, you don't know what all your cards are at the beginning of the game. By using certain cards to peek at your own card, spy on your opponent's card,…",
-    "rank": 1828,
+    "rank": 1829,
     "mechanics": [
       "Hand Management",
       "Memory"
@@ -1635,7 +1635,7 @@
     "maxPlayers": 5,
     "length": 75,
     "weight": 2.819,
-    "rating": 7.32245,
+    "rating": 7.32242,
     "bestPlayers": [
       4
     ],
@@ -1667,7 +1667,7 @@
     "maxPlayers": 8,
     "length": 45,
     "weight": 1.5085,
-    "rating": 7.5266,
+    "rating": 7.52628,
     "bestPlayers": [
       1,
       5,
@@ -1698,8 +1698,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 30,
-    "weight": 1.1408,
-    "rating": 6.9542,
+    "weight": 1.1407,
+    "rating": 6.95424,
     "bestPlayers": [
       3
     ],
@@ -1727,7 +1727,7 @@
     "maxPlayers": 5,
     "length": 20,
     "weight": 1.2076,
-    "rating": 7.16257,
+    "rating": 7.16256,
     "bestPlayers": [
       3
     ],
@@ -1757,7 +1757,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 1.4586,
-    "rating": 7.09696,
+    "rating": 7.0974,
     "bestPlayers": [
       1,
       2
@@ -1782,7 +1782,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.566,
-    "rating": 7.26852,
+    "rating": 7.26839,
     "bestPlayers": [
       3,
       4
@@ -1811,8 +1811,8 @@
     "minPlayers": 2,
     "maxPlayers": 5,
     "length": 25,
-    "weight": 1.7385,
-    "rating": 7.67606,
+    "weight": 1.739,
+    "rating": 7.67623,
     "bestPlayers": [
       2
     ],
@@ -1840,7 +1840,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.9683,
-    "rating": 8.16425,
+    "rating": 8.16411,
     "bestPlayers": [
       2
     ],
@@ -1874,8 +1874,8 @@
     "minPlayers": 2,
     "maxPlayers": 5,
     "length": 40,
-    "weight": 2.0516,
-    "rating": 7.41919,
+    "weight": 2.0553,
+    "rating": 7.41946,
     "bestPlayers": [
       4
     ],
@@ -1902,7 +1902,7 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.3568,
-    "rating": 6.97098,
+    "rating": 6.97161,
     "bestPlayers": [
       2
     ],
@@ -1928,7 +1928,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 2.2787,
-    "rating": 7.08918,
+    "rating": 7.08911,
     "bestPlayers": [
       4
     ],
@@ -1974,7 +1974,7 @@
     "thumbnail": "https://cf.geekdo-images.com/PMNBg0JRPgMeX3fpJefCsw__small/img/frxwPURpG8NM6VQ7s50P84YRexM=/fit-in/200x150/filters:strip_icc()/pic6362643.jpg",
     "type": "comp",
     "description": "Can you ensure a garam (hot) cup of chai (tea) is served to your ever-growing customers on a rainy day? Get ready to dive deep into running a chai tapri (tea shop) by ensuring that your customers get their specific chai…",
-    "rank": 10519,
+    "rank": 10520,
     "mechanics": [
       "Contracts",
       "Hand Management",
@@ -1994,7 +1994,7 @@
     "maxPlayers": 4,
     "length": 180,
     "weight": 3.2222,
-    "rating": 8.14375,
+    "rating": 8.14227,
     "bestPlayers": [
       2,
       4
@@ -2002,7 +2002,7 @@
     "thumbnail": "https://cf.geekdo-images.com/7AANJ4ssEgNyG-OvlyvYYw__small/img/pbn4AeEizrcxKaJF1jVhBe9ZWbA=/fit-in/200x150/filters:strip_icc()/pic8088960.jpg",
     "type": "comp",
     "description": "Chicago '68 pits revolutionary spectacle against civil order at the Democratic National Convention riots of 1968. Players take the role of either the Establishment or the Demonstrators in this fast-paced game of street…",
-    "rank": 10601,
+    "rank": 10538,
     "mechanics": [
       "Action / Event",
       "Area Majority / Influence",
@@ -2023,7 +2023,7 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.0773,
-    "rating": 2.95068,
+    "rating": 2.95012,
     "bestPlayers": [
       1,
       4
@@ -2031,7 +2031,7 @@
     "thumbnail": "https://cf.geekdo-images.com/5V8_ghnJpj0X93ypXch1mQ__small/img/s3nJsf90cI8aO5I5HGswMMOZHHo=/fit-in/200x150/filters:strip_icc()/pic8203150.jpg",
     "type": "comp",
     "description": "Traditional game from ancient India was brought to the UK in 1892 and first commercially published in the USA by Milton Bradley in 1943 (as Chutes and Ladders). Players travel along the squares sometimes using ladders,…",
-    "rank": 32063,
+    "rank": 32071,
     "mechanics": [
       "Events",
       "Race",
@@ -2053,7 +2053,7 @@
     "maxPlayers": 8,
     "length": 60,
     "weight": 2.0452,
-    "rating": 7.22273,
+    "rating": 7.22263,
     "bestPlayers": [
       5,
       6
@@ -2088,14 +2088,14 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.9026,
-    "rating": 7.258,
+    "rating": 7.25859,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/jJsq3gVshPzWL9MJnhmO_A__small/img/1a_eu28Vr0EZZkW5XoL_7YPwqHw=/fit-in/200x150/filters:strip_icc()/pic7977800.jpg",
     "type": "comp",
     "description": "You've been tasked by the city council to put together a plan to transform a whole neighborhood in the city. You have the opportunity to build new housing, office buildings, parks, and leisure areas near the waterfront.…",
-    "rank": 957,
+    "rank": 956,
     "mechanics": [
       "Closed Drafting",
       "Contracts",
@@ -2119,7 +2119,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.2778,
-    "rating": 7.38849,
+    "rating": 7.38917,
     "bestPlayers": [
       3,
       4
@@ -2127,7 +2127,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Ngki1QK4tOw-8z-PvBDpSQ__small/img/PjCSjs3Vx1ht7NtS67wZvQkoHfE=/fit-in/200x150/filters:strip_icc()/pic8058973.jpg",
     "type": "comp",
     "description": "The fate of creatures touched by the spark of intelligence hangs in the balance. You must recruit strong animal allies to your city and unlock the potential of your citizens if your settlement is to survive the days to…",
-    "rank": 3219,
+    "rank": 3218,
     "mechanics": [
       "Follow",
       "Increase Value of Unchosen Resources",
@@ -2152,7 +2152,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.5875,
-    "rating": 7.65467,
+    "rating": 7.65525,
     "bestPlayers": [
       1,
       2,
@@ -2161,7 +2161,7 @@
     "thumbnail": "https://cf.geekdo-images.com/V4p72l84k8FyS1-6FK7OeQ__small/img/CAzUFl-YY2osjVFWHY_2ThOhpTo=/fit-in/200x150/filters:strip_icc()/pic5257338.jpg",
     "type": "teams",
     "description": "City of the Great Machine is a strategy game set in a grim universe of technocratic Victorian steampunk. The game features the conflict between the Great Machine, an artificial intelligence network, and an alliance of…",
-    "rank": 2115,
+    "rank": 2113,
     "mechanics": [
       "Action Queue",
       "Area Movement",
@@ -2183,7 +2183,7 @@
     "maxPlayers": 4,
     "length": 180,
     "weight": 4.2735,
-    "rating": 8.16414,
+    "rating": 8.1643,
     "bestPlayers": [
       2,
       3
@@ -2221,7 +2221,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.5882,
-    "rating": 7.75134,
+    "rating": 7.75135,
     "bestPlayers": [
       3,
       4
@@ -2251,7 +2251,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.4683,
-    "rating": 7.94056,
+    "rating": 7.94064,
     "bestPlayers": [
       4,
       4
@@ -2286,7 +2286,7 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.0948,
-    "rating": 6.79628,
+    "rating": 6.79615,
     "bestPlayers": [
       5
     ],
@@ -2313,7 +2313,7 @@
     "maxPlayers": 4,
     "length": 25,
     "weight": 2.7,
-    "rating": 8.15504,
+    "rating": 8.15072,
     "bestPlayers": [
       3,
       4
@@ -2321,7 +2321,7 @@
     "thumbnail": "https://cf.geekdo-images.com/TZBC8xrO8CoL1wZLrvnusA__small/img/3CMqEdgJJpc5prg8eGM_w2Ovios=/fit-in/200x150/filters:strip_icc()/pic9658208.jpg",
     "type": "coop",
     "description": "Enter the world of Exandria, a land of infinite wonder and unexpected champions, and experience the Critical Role adventures through Codenames. Assemble a party of heroes from the first three Critical Role campaigns,…",
-    "rank": 3816,
+    "rank": 3739,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -2345,14 +2345,14 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.2348,
-    "rating": 7.17057,
+    "rating": 7.17051,
     "bestPlayers": [
       6
     ],
     "thumbnail": "https://cf.geekdo-images.com/TGHPcdYEnD3_QzMohEIrNw__small/img/0bZIFaJEW-3FquBb8jY-SqrrUx8=/fit-in/200x150/filters:strip_icc()/pic9206059.png",
     "type": "coop",
     "description": "What are these strange symbols on the map? They are code for locations where spies must contact secret agents! Two rival spymasters know the agent in each location. They deliver coded messages telling their field…",
-    "rank": 517,
+    "rank": 518,
     "mechanics": [
       "Communication Limits",
       "Memory",
@@ -2403,7 +2403,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.2402,
-    "rating": 7.59004,
+    "rating": 7.58999,
     "bestPlayers": [
       3
     ],
@@ -2438,7 +2438,7 @@
     "maxPlayers": 4,
     "length": 25,
     "weight": 2.0625,
-    "rating": 7.74088,
+    "rating": 7.74048,
     "bestPlayers": [
       2,
       3
@@ -2467,7 +2467,7 @@
     "maxPlayers": 5,
     "length": 100,
     "weight": 2.9835,
-    "rating": 8.07165,
+    "rating": 8.07169,
     "bestPlayers": [
       4
     ],
@@ -2505,7 +2505,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.1657,
-    "rating": 7.546,
+    "rating": 7.54588,
     "bestPlayers": [
       3,
       4
@@ -2535,14 +2535,14 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 1.3306,
-    "rating": 7.25433,
+    "rating": 7.25457,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/JK1HbIGtiVfsIbnw3Q543w__small/img/aLX0aSFbj4WBlK69h0x7j_8bItc=/fit-in/200x150/filters:strip_icc()/pic8004908.jpg",
     "type": "comp",
     "description": "Tonight, the queen holds a banquet that everyone will attend. Will they leave a good impression? Backstabbing is fair game, and no trick is too dirty if it allows you to place your favorite families in the spotlight. In…",
-    "rank": 969,
+    "rank": 968,
     "mechanics": [
       "End Game Bonuses",
       "Set Collection",
@@ -2561,7 +2561,7 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.8421,
-    "rating": 6.78408,
+    "rating": 6.78331,
     "bestPlayers": [
       3,
       4
@@ -2569,7 +2569,7 @@
     "thumbnail": "https://cf.geekdo-images.com/WqOnkBmZQPrP_ad6Q38q1A__small/img/Uv1Aw8FLleLmI8pI0ZxhgNOWmT0=/fit-in/200x150/filters:strip_icc()/pic7266992.png",
     "type": "comp",
     "description": "Take on the role of a fashion model as you hit the runways in New York, Paris, and Tokyo to build your career. In Couture, players seek to win cards through auctions in New York, Paris, and Tokyo. New cards are…",
-    "rank": 4098,
+    "rank": 4099,
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",
@@ -2594,7 +2594,7 @@
     "thumbnail": "https://cf.geekdo-images.com/OaKLFUgTVdUYvGxLT5QjsQ__small/img/Q_G1GlSoIsbibsaOFDmr4_YGwhM=/fit-in/200x150/filters:strip_icc()/pic3090929.jpg",
     "type": "comp",
     "description": "Cry Havoc is a card-driven, asymmetric, area control war game set in a brutal science fiction setting. Each player commands one of four unique factions with varying abilities and units. The game includes 54 custom…",
-    "rank": 1054,
+    "rank": 1055,
     "mechanics": [
       "Area Majority / Influence",
       "Area Movement",
@@ -2621,7 +2621,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.1667,
-    "rating": 7.35169,
+    "rating": 7.35161,
     "bestPlayers": [
       3,
       4,
@@ -2656,8 +2656,8 @@
     "minPlayers": 2,
     "maxPlayers": 6,
     "length": 90,
-    "weight": 2.8435,
-    "rating": 8.09379,
+    "weight": 2.8534,
+    "rating": 8.09352,
     "bestPlayers": [
       4,
       5
@@ -2665,7 +2665,7 @@
     "thumbnail": "https://cf.geekdo-images.com/g4bC44H7rdrl0KLW7LGV5A__small/img/VYVfyXlWVZVGU9uGgK0eoZYn0Sc=/fit-in/200x150/filters:strip_icc()/pic7566828.png",
     "type": "comp",
     "description": "In the Cyclades archipelago, off the shores of a divided Greece, players develop their cities and compete for supremacy under the watchful gaze of the gods. In Cyclades: Legendary Edition, designers have reworked the…",
-    "rank": 518,
+    "rank": 517,
     "mechanics": [
       "Area Majority / Influence",
       "Area Movement",
@@ -2696,7 +2696,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.96,
-    "rating": 7.44272,
+    "rating": 7.44192,
     "bestPlayers": [
       3,
       4
@@ -2753,7 +2753,7 @@
     "maxPlayers": 12,
     "length": 20,
     "weight": 1.5971,
-    "rating": 7.41108,
+    "rating": 7.41097,
     "bestPlayers": [
       6,
       7,
@@ -2790,7 +2790,7 @@
     "maxPlayers": 8,
     "length": 45,
     "weight": 1.8184,
-    "rating": 7.76234,
+    "rating": 7.76242,
     "bestPlayers": [
       4,
       6
@@ -2820,7 +2820,7 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.1846,
-    "rating": 6.85276,
+    "rating": 6.85274,
     "bestPlayers": [
       4,
       6
@@ -2852,14 +2852,14 @@
     "maxPlayers": 4,
     "length": 40,
     "weight": 2.1136,
-    "rating": 7.39957,
+    "rating": 7.39883,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/sTyIZTri7fO2Mt33udtjrA__small/img/qDHpVB8DR1DOy_TuwvpdO3DdYNE=/fit-in/200x150/filters:strip_icc()/pic8955937.jpg",
     "type": "comp",
     "description": "\"Our territory was limited, and resources were scarce, we marched from camp to camp in pursuit of victory.\" —Traditional Dewan song Dewan is a fast-paced, competitive area-placement game for 2-4 players that features…",
-    "rank": 1400,
+    "rank": 1399,
     "mechanics": [
       "Grid Movement",
       "Set Collection"
@@ -2876,7 +2876,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.0857,
-    "rating": 7.6181,
+    "rating": 7.61875,
     "bestPlayers": [
       1,
       2,
@@ -2885,7 +2885,7 @@
     "thumbnail": "https://cf.geekdo-images.com/22F1rYdp8beUphBIopp7xA__small/img/lLz0AtoEJ1AaYFgOgDWpQMFLLqU=/fit-in/200x150/filters:strip_icc()/pic9544452.jpg",
     "type": "comp",
     "description": "Diables is a mid-heavy eurogame in which you lead a colla in the spectacular Mediterranean tradition of the Ball de Diables. Manage your troupe of performers, coordinate different types of fireworks, and adapt to…",
-    "rank": 7580,
+    "rank": 7524,
     "mechanics": [
       "Income",
       "Multi-Use Cards",
@@ -2913,7 +2913,7 @@
     "thumbnail": "https://cf.geekdo-images.com/6fgoKqdjn4JBfgVykPr6wA__small/img/AasZiDHeaRZtlVi0tN7lDML-lmk=/fit-in/200x150/filters:strip_icc()/pic2602443.jpg",
     "type": "comp",
     "description": "Planet earth is overpopulated but recent technological developments open new possibilities – whole cities hovering high in the skies. The first sky city was planned and named Dilluvia Project. Will it succeed, will it…",
-    "rank": 4383,
+    "rank": 4381,
     "mechanics": [
       "Tile Placement",
       "Worker Placement"
@@ -2932,14 +2932,14 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.5556,
-    "rating": 7.64088,
+    "rating": 7.6415,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/ua4aCOHG7HsN-NGcLa1Gjg__small/img/7MU56rA6yAxB6qlZJ3imxr566Fg=/fit-in/200x150/filters:strip_icc()/pic8929353.png",
     "type": "comp",
     "description": "Dino Garden is a euro-style board game where each player becomes the owner of a thrilling dinosaur park, aiming to create a dinosaur park that is uniquely their own. Dino Garden is a standalone title in the Aqua Garden…",
-    "rank": 8616,
+    "rank": 8573,
     "mechanics": [
       "Set Collection",
       "Turn Order: Time Track"
@@ -2964,7 +2964,7 @@
     "thumbnail": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__small/img/8tU6KCVSI5dlcibYTT6mq3K9ljk=/fit-in/200x150/filters:strip_icc()/pic4216110.jpg",
     "type": "comp",
     "description": "In Villainous, each player takes control of one of six Disney characters, each one a villain in a different Disney movie. Each player has their own villain deck, fate deck, player board, and 3D character. On a turn, the…",
-    "rank": 997,
+    "rank": 998,
     "mechanics": [
       "Hand Management",
       "Take That",
@@ -2987,15 +2987,15 @@
     "minPlayers": 2,
     "maxPlayers": 5,
     "length": 20,
-    "weight": 1.3295,
-    "rating": 7.24166,
+    "weight": 1.3371,
+    "rating": 7.24161,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/mhNZFwA0kAS0gX2Tjh0pJw__small/img/tBPESzLWbnCadOhKaSlmtkL2Vlo=/fit-in/200x150/filters:strip_icc()/pic9490614.jpg",
     "type": "comp",
     "description": "Your goal in dnup is to empty your hand of cards. Each player starts with eight or ten cards in hand, with each card having different numbers (from 1-10) at top and bottom, e.g. 1 and 7. Pick up all your cards at once;…",
-    "rank": 1134,
+    "rank": 1131,
     "mechanics": [
       "Hand Management",
       "Ladder Climbing"
@@ -3011,8 +3011,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 2.6897,
-    "rating": 7.78999,
+    "weight": 2.6932,
+    "rating": 7.79375,
     "bestPlayers": [
       2,
       4
@@ -3020,7 +3020,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Uz4rr8VRTss1PKSbxspV0Q__small/img/dsgH9yJYFydcwnyVSz4spJz0eIU=/fit-in/200x150/filters:strip_icc()/pic9628641.jpg",
     "type": "comp",
     "description": "In Drillers, players explore an abandoned mine using their mechs, trying to find and excavate anything useful or valuable left behind by a forgotten mining corporation. Each level of the mine brings new opportunities…",
-    "rank": 1260,
+    "rank": 1248,
     "mechanics": [
       "Area Movement",
       "Deck, Bag, and Pool Building",
@@ -3046,7 +3046,7 @@
     "maxPlayers": 5,
     "length": 20,
     "weight": 1.0156,
-    "rating": 7.06084,
+    "rating": 7.06027,
     "bestPlayers": [
       4
     ],
@@ -3070,7 +3070,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.0831,
-    "rating": 8.40398,
+    "rating": 8.40403,
     "bestPlayers": [
       3,
       4
@@ -3111,7 +3111,7 @@
     "maxPlayers": 4,
     "length": 10,
     "weight": 1.1429,
-    "rating": 6.84839,
+    "rating": 6.84805,
     "bestPlayers": [
       4
     ],
@@ -3140,14 +3140,14 @@
     "maxPlayers": 4,
     "length": 15,
     "weight": 1.2593,
-    "rating": 6.8125,
+    "rating": 6.81307,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/ipuSaHTjxDpXAee-3vttiA__small/img/jw5BDMVYqffzOcB4F_MU2XC4BRI=/fit-in/200x150/filters:strip_icc()/pic336418.jpg",
     "type": "teams",
     "description": "In Dutch Blitz, each player has their own deck of forty cards, with cards 1–10 in four colors; red and blue cards show a Pennsylvania Dutch boy, while yellow and green cards show a Pennsylvania Dutch girl. Each deck has…",
-    "rank": 1896,
+    "rank": 1897,
     "mechanics": [
       "Pattern Building",
       "Race",
@@ -3168,7 +3168,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 2.9059,
-    "rating": 7.6061,
+    "rating": 7.60599,
     "bestPlayers": [
       2,
       3
@@ -3204,7 +3204,7 @@
     "maxPlayers": 6,
     "length": 200,
     "weight": 3.6708,
-    "rating": 8.37467,
+    "rating": 8.37419,
     "bestPlayers": [
       4,
       6
@@ -3246,14 +3246,14 @@
     "maxPlayers": 5,
     "length": 80,
     "weight": 2.3333,
-    "rating": 7.18307,
+    "rating": 7.17847,
     "bestPlayers": [
       5
     ],
     "thumbnail": "https://cf.geekdo-images.com/qXaOwJYEiT2A9Tk1w4gl4w__small/img/UJx0De8ClaieB5j1z8NhOBUqcRY=/fit-in/200x150/filters:strip_icc()/pic8478398.png",
     "type": "comp",
     "description": "We are not alone! It is the 23rd century, and proof of alien life has finally been discovered beyond our solar system. In fact, recent developments in technology have triggered a cascade of discoveries throughout the…",
-    "rank": 4107,
+    "rank": 4109,
     "mechanics": [
       "Auction / Bidding",
       "Auction: Sealed Bid",
@@ -3284,8 +3284,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 150,
-    "weight": 3.6694,
-    "rating": 7.63155,
+    "weight": 3.664,
+    "rating": 7.62712,
     "bestPlayers": [
       2,
       4
@@ -3293,7 +3293,7 @@
     "thumbnail": "https://cf.geekdo-images.com/N6_JQSyPBMT4U7PYO05ZRg__small/img/XLzvvPI2lLO_wPkafEv_0jAz8Mo=/fit-in/200x150/filters:strip_icc()/pic9357499.jpg",
     "type": "comp",
     "description": "For aeons, entropy was an inescapable force of nature. But then humanity evolved to understand it, harness it, and even bend it to their purpose. Your life has been devoted to learning how to shape the very workings of…",
-    "rank": 1952,
+    "rank": 1949,
     "mechanics": [
       "End Game Bonuses",
       "Multi-Use Cards",
@@ -3317,7 +3317,7 @@
     "maxPlayers": 4,
     "length": 40,
     "weight": 2.8673,
-    "rating": 8.16745,
+    "rating": 8.16676,
     "bestPlayers": [
       4,
       4
@@ -3350,7 +3350,7 @@
     "maxPlayers": 6,
     "length": 60,
     "weight": 2.1081,
-    "rating": 7.45774,
+    "rating": 7.45744,
     "bestPlayers": [
       4
     ],
@@ -3377,7 +3377,7 @@
     "maxPlayers": 5,
     "length": 15,
     "weight": 1.0779,
-    "rating": 6.067,
+    "rating": 6.06693,
     "bestPlayers": [
       4,
       5
@@ -3385,7 +3385,7 @@
     "thumbnail": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__small/img/3tH4pIc1Udzkd0tXc6MgVQ59BC0=/fit-in/200x150/filters:strip_icc()/pic2691976.png",
     "type": "comp",
     "description": "Exploding Kittens is a kitty-powered version of Russian Roulette. Players take turns drawing cards until someone draws an exploding kitten and loses the game. The deck is made up of cards that let you avoid exploding by…",
-    "rank": 4106,
+    "rank": 4105,
     "mechanics": [
       "Hand Management",
       "Hot Potato",
@@ -3417,7 +3417,7 @@
     "thumbnail": "https://cf.geekdo-images.com/qxp_a1CTTwc8YH2KrllvCA__small/img/gg-o59s3kYzCdNo1hbB0HeKXo1U=/fit-in/200x150/filters:strip_icc()/pic8064162.png",
     "type": "coop",
     "description": "Embark on an emotional journey with Expressions, a cooperative card game for 2-5 players. Dive into the world of emotions as you decipher the hidden feelings in your friends' hands. Expressions features five…",
-    "rank": 6314,
+    "rank": 6317,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -3437,7 +3437,7 @@
     "maxPlayers": 10,
     "length": 20,
     "weight": 1.0928,
-    "rating": 7.09214,
+    "rating": 7.09218,
     "bestPlayers": [
       6,
       7
@@ -3465,7 +3465,7 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.8256,
-    "rating": 7.49492,
+    "rating": 7.49514,
     "bestPlayers": [
       2,
       3
@@ -3494,14 +3494,14 @@
     "maxPlayers": 5,
     "length": 20,
     "weight": 1.1667,
-    "rating": 7.18733,
+    "rating": 7.18696,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/M7qlLvY2z3a2pFjfAK4GAw__small/img/BD_dDxD0TPWcbNbrvyIWKnGERyg=/fit-in/200x150/filters:strip_icc()/pic8593669.jpg",
     "type": "comp",
     "description": "Farm Hand is a fun and engaging 21-card micro game for 1-5 players in 15-20 mins. A game that neatly fits in your pocket or purse and can be played almost anywhere. The game has 6 asymmetric suits ranging from 1 card…",
-    "rank": 5232,
+    "rank": 5226,
     "mechanics": [
       "Deduction",
       "Predictive Bid",
@@ -3522,7 +3522,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.8657,
-    "rating": 8.15939,
+    "rating": 8.15942,
     "bestPlayers": [
       3
     ],
@@ -3563,7 +3563,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.7558,
-    "rating": 7.81452,
+    "rating": 7.81462,
     "bestPlayers": [
       4,
       4
@@ -3571,7 +3571,7 @@
     "thumbnail": "https://cf.geekdo-images.com/sdimOaBoZ6_VG1153BtzbQ__small/img/mY3CJjlViAX21LSxI0qcVFHpGa4=/fit-in/200x150/filters:strip_icc()/pic6362475.jpg",
     "type": "comp",
     "description": "The universe is organized into many federations which trade, intrigue, develop… One of these federations, still not fully developed yet (5 member planets so far) wants a new delegation to join them, but you are not the…",
-    "rank": 703,
+    "rank": 700,
     "mechanics": [
       "Area Majority / Influence",
       "End Game Bonuses",
@@ -3593,7 +3593,7 @@
     "maxPlayers": 8,
     "length": 20,
     "weight": 1.7333,
-    "rating": 6.58915,
+    "rating": 6.58677,
     "bestPlayers": [
       3
     ],
@@ -3617,7 +3617,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 1.8529,
-    "rating": 7.19582,
+    "rating": 7.19552,
     "bestPlayers": [
       4
     ],
@@ -3643,14 +3643,14 @@
     "maxPlayers": 4,
     "length": 80,
     "weight": 2.8366,
-    "rating": 7.76317,
+    "rating": 7.76315,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__small/img/I6KVJlQgS1GfWDPSWAFNqce4Cgc=/fit-in/200x150/filters:strip_icc()/pic2055255.jpg",
     "type": "comp",
     "description": "Crossing into the Land of 1001 Nights, your caravan arrives at the fabled Sultanate of Naqala. The old sultan just died and control of Naqala is up for grabs! The oracles foretold of strangers who would maneuver the…",
-    "rank": 99,
+    "rank": 98,
     "mechanics": [
       "Auction / Bidding",
       "Constrained Bidding",
@@ -3681,7 +3681,7 @@
     "maxPlayers": 18,
     "length": 20,
     "weight": 1.0391,
-    "rating": 7.18861,
+    "rating": 7.18846,
     "bestPlayers": [
       5,
       6
@@ -3711,14 +3711,14 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 1.2222,
-    "rating": 7.02108,
+    "rating": 7.02104,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/JUxRIEqiGnNbyMHxj8RnzA__small/img/un6jeSqC62C520SgbJKqkdlvKMA=/fit-in/200x150/filters:strip_icc()/pic8339489.png",
     "type": "comp",
     "description": "Floristry is a 2 player, tile-laying game. Players compete at the historic Aalsmeer Dutch Auction to win the best flowers and then use them to create the most charming window display. Each round features a Dutch…",
-    "rank": 5613,
+    "rank": 5608,
     "mechanics": [
       "Auction: Dutch",
       "Real-Time",
@@ -3736,7 +3736,7 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.2485,
-    "rating": 7.26937,
+    "rating": 7.26948,
     "bestPlayers": [
       5
     ],
@@ -3764,14 +3764,14 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.3467,
-    "rating": 7.63828,
+    "rating": 7.63722,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/G8QE3IbgF41q75PY4kC1nA__small/img/69pYEVOCWdrjpWuS18AkVpIdXrE=/fit-in/200x150/filters:strip_icc()/pic9060310.jpg",
     "type": "comp",
     "description": "In Forestry, players take on the role of forest stewards dedicated to sustainable forest management. The game challenges players to balance the demands of harvesting resources and fulfilling contracts with the need for…",
-    "rank": 2024,
+    "rank": 2026,
     "mechanics": [
       "Action Points",
       "Contracts",
@@ -3823,14 +3823,14 @@
     "maxPlayers": 10,
     "length": 10,
     "weight": 1.25,
-    "rating": 6.8133,
+    "rating": 6.81183,
     "bestPlayers": [
       6
     ],
     "thumbnail": "https://cf.geekdo-images.com/NgY6zLy0EGdhfHdufrgxFQ__small/img/EeNA5aXqAF4MxQlrjT9eUc78R90=/fit-in/200x150/filters:strip_icc()/pic9202756.jpg",
     "type": "coop",
     "description": "In each game of French Toast, one player acts as the Toastmaster, drawing a Secret Word that you and your friends have to guess. The catch? The Toastmaster may only communicate by repeating your guesses back to you!…",
-    "rank": 5848,
+    "rank": 5846,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -3856,8 +3856,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 150,
-    "weight": 4.4029,
-    "rating": 8.34519,
+    "weight": 4.4032,
+    "rating": 8.34504,
     "bestPlayers": [
       3,
       4
@@ -3896,7 +3896,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 3.9911,
-    "rating": 8.27216,
+    "rating": 8.27161,
     "bestPlayers": [
       3
     ],
@@ -3946,7 +3946,7 @@
     "thumbnail": "https://cf.geekdo-images.com/rxTaDS5kX4Bq27RYHtWg6A__small/img/TtmGjxNmQUDxA_tjf5RRJSEwLcs=/fit-in/200x150/filters:strip_icc()/pic9025953.png",
     "type": "comp",
     "description": "The year is 1610. The world, as we know it, is on the precipice of change, a fragile balance between ancient dogma and dawning reason. Whispers of a new truth echo through the hallowed halls of academia and across…",
-    "rank": 13137,
+    "rank": 13140,
     "mechanics": [
       "Closed Drafting",
       "Contracts",
@@ -3974,7 +3974,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 4.2071,
-    "rating": 7.99586,
+    "rating": 7.99577,
     "bestPlayers": [
       3,
       4
@@ -4008,7 +4008,7 @@
     "maxPlayers": 5,
     "length": 20,
     "weight": 1.238,
-    "rating": 6.71199,
+    "rating": 6.71191,
     "bestPlayers": [
       3,
       4
@@ -4016,7 +4016,7 @@
     "thumbnail": "https://cf.geekdo-images.com/g4pn1ieUKfIhERl5Ym6joQ__small/img/IRLfNA-yFg0etLOeNFp7QKFsea4=/fit-in/200x150/filters:strip_icc()/pic4203279.png",
     "type": "coop",
     "description": "Players in The Game try to discard all 98 cards in the deck onto four discard piles in order to win, but they need to do so in the right ways. Each player starts with 6-8 cards in their hand depending on the number of…",
-    "rank": 1365,
+    "rank": 1364,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -4035,15 +4035,15 @@
     "minPlayers": 3,
     "maxPlayers": 6,
     "length": 20,
-    "weight": 1.5642,
-    "rating": 7.54287,
+    "weight": 1.5708,
+    "rating": 7.54272,
     "bestPlayers": [
       5
     ],
     "thumbnail": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__small/img/9hYAUB4S9PHAVvUoPEcaRm7jHIg=/fit-in/200x150/filters:strip_icc()/pic7962719.jpg",
     "type": "coop",
     "description": "Round up your gang and get ready to pull off a series of bank heists using the power of poker! In The Gang, a co-operative version of Texas Hold'em, players bet on how good they think their hand of cards will be…",
-    "rank": 346,
+    "rank": 345,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -4063,7 +4063,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.8986,
-    "rating": 7.47663,
+    "rating": 7.47635,
     "bestPlayers": [
       2,
       3
@@ -4071,7 +4071,7 @@
     "thumbnail": "https://cf.geekdo-images.com/2y2A4qcoGamLcYNLv8wb5A__small/img/U27Rs0NzKCs5s6V5CeA-fw5e4Lc=/fit-in/200x150/filters:strip_icc()/pic5975231.jpg",
     "type": "comp",
     "description": "2212: Ginkgo Biloba, the oldest and strongest tree in the world, has become the symbol of a new method for building cities in symbiosis with nature. Humans have exhausted the resources that the Earth offered them, and…",
-    "rank": 453,
+    "rank": 454,
     "mechanics": [
       "Area Majority / Influence",
       "Closed Drafting",
@@ -4101,7 +4101,7 @@
     "maxPlayers": 4,
     "length": 15,
     "weight": 1.2787,
-    "rating": 7.53755,
+    "rating": 7.5386,
     "bestPlayers": [
       2,
       3
@@ -4109,7 +4109,7 @@
     "thumbnail": "https://cf.geekdo-images.com/3mxe3Ur8M3sUxBSp1X5G5w__small/img/SUXNNUMo-uPXqbPBRa0CQf45tY8=/fit-in/200x150/filters:strip_icc()/pic9492414.png",
     "type": "comp",
     "description": "Got Five! is a game of logic and deduction in which players try to uncover the five hidden numbers placed on their stand. Each player can see everyone else’s tiles, but never their own, and must rely on shared…",
-    "rank": 1196,
+    "rank": 1187,
     "mechanics": [
       "Deduction",
       "Paper-and-Pencil",
@@ -4127,8 +4127,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.1897,
-    "rating": 7.9629,
+    "weight": 3.1895,
+    "rating": 7.96304,
     "bestPlayers": [
       2
     ],
@@ -4158,7 +4158,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 2.9289,
-    "rating": 7.77435,
+    "rating": 7.77436,
     "bestPlayers": [
       5
     ],
@@ -4189,7 +4189,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 3.7015,
-    "rating": 8.25227,
+    "rating": 8.25223,
     "bestPlayers": [
       3
     ],
@@ -4235,7 +4235,7 @@
     "thumbnail": "https://cf.geekdo-images.com/jl6wYksv1QE6oBw1Gn5zoQ__small/img/cRhlT0IECmsNSE7cl36soJBWa8w=/fit-in/200x150/filters:strip_icc()/pic9557002.png",
     "type": "comp",
     "description": "The follow-up, stand alone sequel to the runaway hit party game. All new questions and a full set of components for up to 12 players. These questions can be mix and matched with the original Green Team Wins. More…",
-    "rank": 17409,
+    "rank": 17411,
     "mechanics": [
       "Paper-and-Pencil",
       "Team-Based Game"
@@ -4252,7 +4252,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 2.0515,
-    "rating": 7.60706,
+    "rating": 7.6074,
     "bestPlayers": [
       2,
       3
@@ -4292,7 +4292,7 @@
     "thumbnail": "https://cf.geekdo-images.com/j7WFf1TQoh8HxRH_dHexqg__small/img/hZRKBaN8yfPfIWRHot5f1XEQ320=/fit-in/200x150/filters:strip_icc()/pic4103445.jpg",
     "type": "comp",
     "description": "In war-torn feudal Japan, the soldiers are restless. The endless battles, betrayals, and broken promises have the soldiers questioning where their loyalties lie. Meanwhile, the daimyo are strategizing, marshaling their…",
-    "rank": 3055,
+    "rank": 3057,
     "mechanics": [
       "Enclosure",
       "Hand Management",
@@ -4313,14 +4313,14 @@
     "maxPlayers": 6,
     "length": 60,
     "weight": 2.375,
-    "rating": 6.69474,
+    "rating": 6.69752,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/6v50UXtWsG9hfawQbWZeCg__small/img/4jS85c34kAF4z7Mt_LidZ9B4XQk=/fit-in/200x150/filters:strip_icc()/pic8579689.png",
     "type": "comp",
     "description": "Step into the heart of the Conclave, where tradition, intrigue, and ambition collide. In Habemus Papam, players take on the roles of Cardinal factions, each representing distinct interests within the Catholic Church.…",
-    "rank": 9045,
+    "rank": 9019,
     "mechanics": [
       "Area Majority / Influence",
       "Betting and Bluffing",
@@ -4343,7 +4343,7 @@
     "maxPlayers": 5,
     "length": 25,
     "weight": 1.6911,
-    "rating": 7.02592,
+    "rating": 7.02598,
     "bestPlayers": [
       4
     ],
@@ -4373,7 +4373,7 @@
     "maxPlayers": 2,
     "length": 15,
     "weight": 1.6701,
-    "rating": 7.44422,
+    "rating": 7.4443,
     "bestPlayers": [
       2
     ],
@@ -4403,7 +4403,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 3.0881,
-    "rating": 7.75796,
+    "rating": 7.75776,
     "bestPlayers": [
       5
     ],
@@ -4432,7 +4432,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 2.0146,
-    "rating": 8.04536,
+    "rating": 8.04581,
     "bestPlayers": [
       2,
       3
@@ -4466,7 +4466,7 @@
     "maxPlayers": 5,
     "length": 150,
     "weight": 3.7031,
-    "rating": 7.83256,
+    "rating": 7.83243,
     "bestPlayers": [
       3
     ],
@@ -4497,8 +4497,8 @@
     "minPlayers": 1,
     "maxPlayers": 6,
     "length": 60,
-    "weight": 2.2029,
-    "rating": 7.98508,
+    "weight": 2.2036,
+    "rating": 7.98516,
     "bestPlayers": [
       5,
       6
@@ -4532,8 +4532,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 180,
-    "weight": 4.2691,
-    "rating": 8.33762,
+    "weight": 4.2688,
+    "rating": 8.33724,
     "bestPlayers": [
       4,
       4
@@ -4565,7 +4565,7 @@
     "maxPlayers": 20,
     "length": 30,
     "weight": 1,
-    "rating": 6.56228,
+    "rating": 6.56238,
     "bestPlayers": [
       7,
       8,
@@ -4591,8 +4591,8 @@
     "minPlayers": 3,
     "maxPlayers": 5,
     "length": 30,
-    "weight": 1.4793,
-    "rating": 7.20336,
+    "weight": 1.4787,
+    "rating": 7.20348,
     "bestPlayers": [
       4,
       5
@@ -4619,14 +4619,14 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.5556,
-    "rating": 6.95781,
+    "rating": 6.95501,
     "bestPlayers": [
       5
     ],
     "thumbnail": "https://cf.geekdo-images.com/1Kn9fhAWosnKaNGjwKgYGw__small/img/q8EqAp0qW3Y_QT-U5I1dw0MwTY0=/fit-in/200x150/filters:strip_icc()/pic9225195.png",
     "type": "comp",
     "description": "Honeypot is a quick and simple I Stack, You Choose game for 1-6 players with delightful artwork by Kwanchai Moriya! In Honeypot, players take on the role of secret agent bears trying to gather the best intel and spy…",
-    "rank": 6675,
+    "rank": 6678,
     "mechanics": [
       "Closed Drafting",
       "Deduction",
@@ -4661,7 +4661,7 @@
     "thumbnail": "https://cf.geekdo-images.com/SoClIcwjDo_iZs0idVikDw__small/img/YSf5Z99aBqAlNKaGBj_oGb1oKH4=/fit-in/200x150/filters:strip_icc()/pic4848330.jpg",
     "type": "coop",
     "description": "Imagine living in a place so wretched that it's not plagued by one, two, or even three monsters — but seven of the most horrifying fiends! In this game, you'll come face to face with them all as you work together to rid…",
-    "rank": 248,
+    "rank": 249,
     "mechanics": [
       "Action Points",
       "Cooperative Game",
@@ -4685,7 +4685,7 @@
     "maxPlayers": 99,
     "length": 20,
     "weight": 1.2112,
-    "rating": 7.7329,
+    "rating": 7.73219,
     "bestPlayers": [
       5,
       6
@@ -4712,8 +4712,8 @@
     "minPlayers": 3,
     "maxPlayers": 10,
     "length": 30,
-    "weight": 1.0567,
-    "rating": 6.40441,
+    "weight": 1.0634,
+    "rating": 6.40415,
     "bestPlayers": [
       6,
       7,
@@ -4722,7 +4722,7 @@
     "thumbnail": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__small/img/EJ5gcczwsYvSavYuO4UoNPS45vo=/fit-in/200x150/filters:strip_icc()/pic5390676.jpg",
     "type": "comp",
     "description": "What hue do you think of when we say “apple”? Hues and Cues is a vibrant game of colorful communication where players are challenged to make connections to colors with words. Using only one and two-word cues, players…",
-    "rank": 2505,
+    "rank": 2507,
     "mechanics": [
       "Communication Limits",
       "Deduction",
@@ -4743,7 +4743,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.0536,
-    "rating": 7.57864,
+    "rating": 7.57877,
     "bestPlayers": [
       4
     ],
@@ -4772,7 +4772,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.2178,
-    "rating": 7.71176,
+    "rating": 7.71229,
     "bestPlayers": [
       4
     ],
@@ -4814,14 +4814,14 @@
     "maxPlayers": 4,
     "length": 40,
     "weight": 1.4103,
-    "rating": 6.95934,
+    "rating": 6.95905,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/VrY3Gy9bI9Df1rrzdRPmEw__small/img/cd30GUdne1vP_2daEtP2rIlrzLY=/fit-in/200x150/filters:strip_icc()/pic4708322.png",
     "type": "comp",
     "description": "In Front of the Elevators (エレベータ前で) is a card game in which you compete to get more of your family members in the front of the elevator line at the department store than other players can. Today, the whole family has…",
-    "rank": 2696,
+    "rank": 2697,
     "mechanics": [
       "Area Majority / Influence",
       "Hand Management"
@@ -4838,7 +4838,7 @@
     "maxPlayers": 5,
     "length": 100,
     "weight": 3.071,
-    "rating": 7.28543,
+    "rating": 7.28542,
     "bestPlayers": [
       4,
       5
@@ -4846,7 +4846,7 @@
     "thumbnail": "https://cf.geekdo-images.com/4X3HUNl0WsJnTcJYi7bu9Q__small/img/VoGvu2BX5IyMRXZMRywYKuYqEaw=/fit-in/200x150/filters:strip_icc()/pic285822.jpg",
     "type": "comp",
     "description": "Stefan Feld's 3rd game by Alea is In the Year of the Dragon. Players take on the role of Chinese rulers around the year 1000. The game plays out in twelve rounds, with each round representing one month in a year that…",
-    "rank": 527,
+    "rank": 528,
     "mechanics": [
       "Action Drafting",
       "Events",
@@ -4867,7 +4867,7 @@
     "maxPlayers": 5,
     "length": 240,
     "weight": 3.9729,
-    "rating": 7.94854,
+    "rating": 7.94866,
     "bestPlayers": [
       1,
       4
@@ -4907,7 +4907,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 1.6964,
-    "rating": 6.95288,
+    "rating": 6.95169,
     "bestPlayers": [
       4,
       5
@@ -4915,7 +4915,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Kimz03Spg3dB96_O-xbcPg__small/img/4MXilcl8plyqXtNQoCk6pE_lroM=/fit-in/200x150/filters:strip_icc()/pic7233520.png",
     "type": "teams",
     "description": "The Mostly Cooperative Trick-Taking Game You are a group of secret agents and must work together to complete your missions. But beware! An insider is hiding amongst you, sabotaging you at every turn and collecting…",
-    "rank": 2169,
+    "rank": 2172,
     "mechanics": [
       "Communication Limits",
       "Deduction",
@@ -4941,7 +4941,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.5853,
-    "rating": 7.53258,
+    "rating": 7.53268,
     "bestPlayers": [
       4
     ],
@@ -4974,7 +4974,7 @@
     "maxPlayers": 10,
     "length": 10,
     "weight": 1.0105,
-    "rating": 7.31604,
+    "rating": 7.31566,
     "bestPlayers": [
       5,
       6
@@ -4982,7 +4982,7 @@
     "thumbnail": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__small/img/8ETGKUTLt4EU-wmmPZwoIcNmPxk=/fit-in/200x150/filters:strip_icc()/pic8381709.png",
     "type": "coop",
     "description": "ito is a cooperative game where you and your friends will each get your own secret number you then have to try to put in order as a group based on the clues you give related to the chosen theme. At the start of the…",
-    "rank": 980,
+    "rank": 981,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -5001,8 +5001,8 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 30,
-    "weight": 1.4633,
-    "rating": 7.47794,
+    "weight": 1.4634,
+    "rating": 7.47809,
     "bestPlayers": [
       2
     ],
@@ -5037,7 +5037,7 @@
     "maxPlayers": 10,
     "length": 15,
     "weight": 1.1667,
-    "rating": 7.49942,
+    "rating": 7.49077,
     "bestPlayers": [
       4,
       5,
@@ -5046,7 +5046,7 @@
     "thumbnail": "https://cf.geekdo-images.com/mPm_DOhFwXAnl2rI2gZ08g__small/img/BFNhp55kBmeBlDG8i-BqIvWOSkA=/fit-in/200x150/filters:strip_icc()/pic9476106.jpg",
     "type": "coop",
     "description": "Your goal each round is to convey a secret word to the round's guesser. You and your team gets to spell three words in order to do that. Players spells one letter each. The catch? They aren't allowed to discuss what…",
-    "rank": 4487,
+    "rank": 4484,
     "mechanics": [
       "Cooperative Game",
       "Spelling"
@@ -5064,7 +5064,7 @@
     "maxPlayers": 10,
     "length": 90,
     "weight": 1.0288,
-    "rating": 6.19869,
+    "rating": 6.19827,
     "bestPlayers": [
       5,
       6
@@ -5072,7 +5072,7 @@
     "thumbnail": "https://cf.geekdo-images.com/ohrUtQ0FGHPSFxfSX2Ltmg__small/img/r9PhVsbOjPDDLfVKBhwrPnqV4LI=/fit-in/200x150/filters:strip_icc()/pic6411897.png",
     "type": "comp",
     "description": "From the creators of Cyanide & Happiness comes a card game where players compete to finish an awful comic strip. The creators said: \"Someone on the Internet once told us that making stick figure comics is easy as hell,…",
-    "rank": 3661,
+    "rank": 3663,
     "mechanics": [
       "Hand Management",
       "Player Judge",
@@ -5094,14 +5094,14 @@
     "maxPlayers": 4,
     "length": 50,
     "weight": 2.0133,
-    "rating": 6.97473,
+    "rating": 6.97522,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/wpkz4nS0Iqdv46zjsB3xhw__small/img/O29rsYOrkfjaUrW65LLOxMK1ghs=/fit-in/200x150/filters:strip_icc()/pic7371921.jpg",
     "type": "comp",
     "description": "Each player has their own small island paradise where they grow delicious fruit. To win, you must gain the most points by cleverly supplying ships and by adding the best businesses to your island. Your turn in Juicy…",
-    "rank": 1840,
+    "rank": 1838,
     "mechanics": [
       "Area Movement",
       "Contracts",
@@ -5121,12 +5121,12 @@
     "maxPlayers": 8,
     "length": 45,
     "weight": 0,
-    "rating": 5.37561,
+    "rating": 5.34286,
     "bestPlayers": null,
     "thumbnail": "https://cf.geekdo-images.com/CFR4YjAnBr5L-bAmSITRrA__small/img/0uDFsy0ZG4foQBLzDA8YvDIVL08=/fit-in/200x150/filters:strip_icc()/pic9512800.png",
     "type": "comp",
     "description": "JumbleJack is a high-energy deduction party game wrapped in a cursed pirate ritual. Each player is a member of a villainous pirate crew with a hidden identity determined at the start of the game. Every crew member has a…",
-    "rank": 29066,
+    "rank": 29164,
     "mechanics": [
       "Deduction",
       "Memory",
@@ -5147,14 +5147,14 @@
     "maxPlayers": 5,
     "length": 15,
     "weight": 1.1379,
-    "rating": 7.04721,
+    "rating": 7.04732,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/-s3g7tvzTk-aylhc7Uy2pw__small/img/s2po1RsewfUXnUPOLaTGEIVs5jE=/fit-in/200x150/filters:strip_icc()/pic8918687.png",
     "type": "comp",
     "description": "Jungo is a hand-building game in which you try to be the first player to get rid of your cards. From a deck of 72 cards, with eight copies each of 1-8, players get a hand of cards that they cannot rearrange. The…",
-    "rank": 2168,
+    "rank": 2164,
     "mechanics": [
       "Hand Management",
       "Ladder Climbing"
@@ -5172,7 +5172,7 @@
     "maxPlayers": 7,
     "length": 60,
     "weight": 1.0322,
-    "rating": 7.58562,
+    "rating": 7.58551,
     "bestPlayers": [
       6,
       7
@@ -5202,14 +5202,14 @@
     "maxPlayers": 2,
     "length": 40,
     "weight": 2.0519,
-    "rating": 6.60726,
+    "rating": 6.60724,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/UdhhVlmQihMbvlNSvY1lUA__small/img/bc5NxkspfUfPskxlC30SxlwNyxs=/fit-in/200x150/filters:strip_icc()/pic2606165.jpg",
     "type": "comp",
     "description": "\"Who will rule the South Seas? Two Kahuna - ancient sorcerers of the Pacific - compete for dominance on an archipelago consisting of twelve small islands. Using their magic and wisdom, they struggle for control of the…",
-    "rank": 1677,
+    "rank": 1676,
     "mechanics": [
       "Area Majority / Influence",
       "Hand Management",
@@ -5233,7 +5233,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 3.008,
-    "rating": 7.61823,
+    "rating": 7.61827,
     "bestPlayers": [
       4,
       5
@@ -5266,14 +5266,14 @@
     "maxPlayers": 6,
     "length": 120,
     "weight": 3.3309,
-    "rating": 7.70671,
+    "rating": 7.70662,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/HbfgxDJZQnNEZQKvpmJxQg__small/img/5t1MtJEDdhSgtyJlmu3Hu1qR_ZQ=/fit-in/200x150/filters:strip_icc()/pic2278942.jpg",
     "type": "comp",
     "description": "Keyflower is a game for two to six players played over four rounds. Each round represents a season: spring, summer, autumn, and finally winter. Each player starts the game with a \"home\" tile and an initial team of eight…",
-    "rank": 137,
+    "rank": 138,
     "mechanics": [
       "Auction / Bidding",
       "Auction: Fixed Placement",
@@ -5315,7 +5315,7 @@
     "thumbnail": "https://cf.geekdo-images.com/8erQCUG1vQw9EnCAX1d59Q__small/img/PtjcJWjaj7MCH7386B8VX--bSwk=/fit-in/200x150/filters:strip_icc()/pic6267705.png",
     "type": "coop",
     "description": "Your favorite British Baker, Kim-Joy, has moved to a magical forest and opened up a small bakery. Now she needs your help to keep customers happy. From sly foxes to needy cats, gossipy ducks to clumsy dinosaurs, you’re…",
-    "rank": 7145,
+    "rank": 7149,
     "mechanics": [
       "Action Points",
       "Cooperative Game",
@@ -5334,14 +5334,14 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.7059,
-    "rating": 7.87478,
+    "rating": 7.87858,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/Yo5tR3aWzRRCM7dGrEq6IQ__small/img/VzE_yw6GHuCwaxQyQhz69nESJC0=/fit-in/200x150/filters:strip_icc()/pic9390673.png",
     "type": "comp",
     "description": "The True King of Monsters is finally here! Toho’s legendary Kaijus clash in an epic battle to decide who will be the definitive King of Tokyo. Play as Godzilla, King Ghidorah, Hedorah, Rodan, Mothra, and Mechagodzilla.…",
-    "rank": 3510,
+    "rank": 3481,
     "mechanics": [
       "Dice Rolling",
       "Die Icon Resolution",
@@ -5367,7 +5367,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.3368,
-    "rating": 7.73721,
+    "rating": 7.73756,
     "bestPlayers": [
       3,
       4
@@ -5375,7 +5375,7 @@
     "thumbnail": "https://cf.geekdo-images.com/ar_YhktX6VcXBLcEfnu_dw__small/img/XlZo63iHoNfh7yKZdJiJj2Wfglo=/fit-in/200x150/filters:strip_icc()/pic7464921.png",
     "type": "comp",
     "description": "Join other ambitious guild leaders in mining and developing the famous City of Silver during its period of rapid economic growth and expansion in the 14th century — from the first discovery of silver near the Cistercian…",
-    "rank": 486,
+    "rank": 485,
     "mechanics": [
       "Action Queue",
       "Events",
@@ -5402,7 +5402,7 @@
     "maxPlayers": 2,
     "length": 15,
     "weight": 1.0862,
-    "rating": 7.28955,
+    "rating": 7.28819,
     "bestPlayers": [
       2
     ],
@@ -5425,14 +5425,14 @@
     "maxPlayers": 2,
     "length": 60,
     "weight": 2.2222,
-    "rating": 8.15191,
+    "rating": 8.15758,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/6ckw7g0al43ARdYWcwY5uQ__small/img/3foTHhO81w_zCji48qmzWDXi5ZY=/fit-in/200x150/filters:strip_icc()/pic9627746.jpg",
     "type": "comp",
     "description": "You’ve worked hard to earn your spot in the Adventurers Guild, but one last obstacle remains. You must square off with a cunning rival guild hopeful in an exam of precarious paths that will test your skills at building…",
-    "rank": 1739,
+    "rank": 1722,
     "mechanics": [
       "Action Points",
       "Deduction",
@@ -5455,7 +5455,7 @@
     "minPlayers": 2,
     "maxPlayers": 10,
     "length": 25,
-    "weight": 1.4865,
+    "weight": 1.5,
     "rating": 6.84215,
     "bestPlayers": [
       2,
@@ -5469,7 +5469,7 @@
       "teams"
     ],
     "description": "Landmarks is a word game of hidden paths and clever clues. Your party is lost deep in an island jungle, relying on you to guide them to safety and treasure! In this jungle, every word matters. Use strategic wordplay to…",
-    "rank": 2742,
+    "rank": 2743,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game"
@@ -5516,14 +5516,14 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 2.9583,
-    "rating": 7.19759,
+    "rating": 7.19735,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/zFwQQ8dyRdnLCt2usmnBfg__small/img/4vSKbL_1UcpPBOacTNbl9avkPJ0=/fit-in/200x150/filters:strip_icc()/pic9005043.png",
     "type": "comp",
     "description": "All aboard the Lightning Train! Steer your railway company through a land of strategic opportunity in Lightning Train, a new bag-building train game from the creators of Clank! and Dune: Imperium. Build your bag to…",
-    "rank": 3838,
+    "rank": 3828,
     "mechanics": [
       "Deck, Bag, and Pool Building"
     ],
@@ -5539,7 +5539,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.5644,
-    "rating": 8.15942,
+    "rating": 8.15944,
     "bestPlayers": [
       3
     ],
@@ -5571,8 +5571,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 20,
-    "weight": 1.9309,
-    "rating": 7.97832,
+    "weight": 1.9312,
+    "rating": 7.97795,
     "bestPlayers": [
       4
     ],
@@ -5601,7 +5601,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.3458,
-    "rating": 7.35442,
+    "rating": 7.35429,
     "bestPlayers": [
       4
     ],
@@ -5634,7 +5634,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 2.4477,
-    "rating": 7.73046,
+    "rating": 7.73045,
     "bestPlayers": [
       3,
       4
@@ -5666,7 +5666,7 @@
     "maxPlayers": 2,
     "length": 30,
     "weight": 1.4742,
-    "rating": 7.26237,
+    "rating": 7.2624,
     "bestPlayers": [
       2
     ],
@@ -5723,7 +5723,7 @@
     "maxPlayers": 4,
     "length": 20,
     "weight": 1.1838,
-    "rating": 7.22573,
+    "rating": 7.22569,
     "bestPlayers": [
       1,
       4
@@ -5760,7 +5760,7 @@
     "thumbnail": "https://cf.geekdo-images.com/LhlnjdHHxuGD7_vnmC2QhQ__small/img/c2WzRTNwZvtn2rG8Cea7vOcnSd8=/fit-in/200x150/filters:strip_icc()/pic8308857.jpg",
     "type": "teams",
     "description": "You have just been selected to appear as a contestant on a new reality dating show. While every contestant on the show claims to be looking for love, some contestants are actually just trying to get famous. Your goal is…",
-    "rank": 14342,
+    "rank": 14346,
     "mechanics": [
       "Take That"
     ],
@@ -5778,7 +5778,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 3.8421,
-    "rating": 8.11205,
+    "rating": 8.11258,
     "bestPlayers": [
       3,
       4
@@ -5786,7 +5786,7 @@
     "thumbnail": "https://cf.geekdo-images.com/NNOCMpxKchQb_ByLmvDfRQ__small/img/hgZk4xlsFSfbXyMy2Y32dFqXCHM=/fit-in/200x150/filters:strip_icc()/pic8145392.png",
     "type": "comp",
     "description": "Luthier transports players to the height of classical music in Western Europe, when the art of the instrument was upheld equally by skilled craftspeople, noble patrons, virtuoso performers, and famous composers such as…",
-    "rank": 407,
+    "rank": 405,
     "mechanics": [
       "Area Majority / Influence",
       "Auction / Bidding",
@@ -5823,7 +5823,7 @@
     "thumbnail": "https://cf.geekdo-images.com/nvdogXld5bIr8uXIq2M-uA__small/img/j82wTfCvi4Cjq3Pa3aJDLS1nuRw=/fit-in/200x150/filters:strip_icc()/pic2519675.jpg",
     "type": "teams",
     "description": "Havana, December 29, 1955: At the end of the meal offered at his \"faithful\" henchmen, don Alessandro evokes the \"business\" in progress. Suddenly, the phone rang in the back room of the restaurant. The Godfather is…",
-    "rank": 2500,
+    "rank": 2501,
     "mechanics": [
       "Hidden Roles",
       "Player Elimination",
@@ -5846,14 +5846,14 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.7436,
-    "rating": 6.93042,
+    "rating": 6.93067,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/NVsxRYyE_vIBzObK72maCQ__small/img/mbTY-NayWlIEb4Jpry95-Icqeko=/fit-in/200x150/filters:strip_icc()/pic9402780.jpg",
     "type": "coop",
     "description": "Description from the publisher: After being stripped of all their possessions, a mage, a warrior, an elf, and a dwarf are forced to go rob the local Magic Maze shopping mall for all the equipment necessary for their…",
-    "rank": 818,
+    "rank": 819,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -5880,8 +5880,8 @@
     "minPlayers": 2,
     "maxPlayers": 6,
     "length": 30,
-    "weight": 1.1751,
-    "rating": 7.72514,
+    "weight": 1.1745,
+    "rating": 7.72623,
     "bestPlayers": [
       5,
       6
@@ -5889,7 +5889,7 @@
     "thumbnail": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__small/img/tWEmoT1EaoYUpbwrTGCLMHaaZGs=/fit-in/200x150/filters:strip_icc()/pic9106864.png",
     "type": "comp",
     "description": "Magical Athlete is a racing game of pure chaos! Roll a die and move your racer that many spaces — but all the racers have wacky, game-breaking abilities. Race four times, then whoever has the most points wins! Before…",
-    "rank": 239,
+    "rank": 238,
     "mechanics": [
       "Dice Rolling",
       "Open Drafting",
@@ -5921,7 +5921,7 @@
     "thumbnail": "https://cf.geekdo-images.com/yCj3DQLmxwdSCjXlt-styQ__small/img/VlU8eNskscg8lSXPSVSv0anZ66c=/fit-in/200x150/filters:strip_icc()/pic5275652.jpg",
     "type": "comp",
     "description": "In Maglev Metro, utilize state-of-the-art magnetic levitation technology to build a metropolitan rail system, transporting workers and robots beneath the city. Replace aging Manhattan and Berlin subway systems with…",
-    "rank": 1438,
+    "rank": 1439,
     "mechanics": [
       "End Game Bonuses",
       "Hexagon Grid",
@@ -6008,7 +6008,7 @@
     "thumbnail": "https://cf.geekdo-images.com/gaiG9Iv8S3G6ppC5AKlNIQ__small/img/85q4rpTU8rQy3n0-agc3YUjda4o=/fit-in/200x150/filters:strip_icc()/pic4912833.png",
     "type": "teams",
     "description": "In the game Medium, players act as psychic mediums, harnessing their powerful extra-sensory abilities to access other players’ thoughts. Together in pairs, they mentally determine the Medium: the word that connects the…",
-    "rank": 2393,
+    "rank": 2392,
     "mechanics": [
       "Communication Limits",
       "Targeted Clues",
@@ -6029,14 +6029,14 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 2.7692,
-    "rating": 6.70312,
+    "rating": 6.70201,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/GINqipWTQ4BdR-zC-LLbPg__small/img/nDmHL2bzCA9DVSDzra9_QdpbAL0=/fit-in/200x150/filters:strip_icc()/pic8634817.jpg",
     "type": "comp",
     "description": "In Merchants of Andromeda, you have to play the game of space politics, casting votes in the Senate, bidding on lucrative space goods, or resorting to ship combat! At the start of your turn, you draw three cards (one at…",
-    "rank": 7561,
+    "rank": 7544,
     "mechanics": [
       "Area Majority / Influence",
       "Auction / Bidding",
@@ -6058,14 +6058,14 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.4414,
-    "rating": 7.46216,
+    "rating": 7.46133,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/y6DEV5Qf6hyXpxRlafgOWw__small/img/aVefQAlc_n4d3GCToQYMluFpgBs=/fit-in/200x150/filters:strip_icc()/pic5314414.jpg",
     "type": "comp",
     "description": "Merv: The Heart of the Silk Road is a tense economic game charting the rise and fall of the greatest city in the world. In Merv, players are vying to amass power and wealth in the prosperous heart of the Silk Road.…",
-    "rank": 789,
+    "rank": 791,
     "mechanics": [
       "Auction: Turn Order Until Pass",
       "Contracts",
@@ -6094,7 +6094,7 @@
     "maxPlayers": 8,
     "length": 45,
     "weight": 2.5946,
-    "rating": 7.27043,
+    "rating": 7.2706,
     "bestPlayers": [
       2,
       6
@@ -6102,7 +6102,7 @@
     "thumbnail": "https://cf.geekdo-images.com/frUdtDANyn4FbMypP2Lk1g__small/img/1I5KJjLj8qW3rffHnFKRkrOcRd8=/fit-in/200x150/filters:strip_icc()/pic7704592.jpg",
     "type": "coop",
     "description": "In A Message From The Stars, a team of scientists seeks to decipher cryptic messages from an extraterrestrial civilization. Set against a backdrop of cosmic mystery, players take on the roles of brilliant scientists…",
-    "rank": 2523,
+    "rank": 2521,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -6125,7 +6125,7 @@
     "maxPlayers": 4,
     "length": 20,
     "weight": 1.0729,
-    "rating": 6.7016,
+    "rating": 6.70152,
     "bestPlayers": [
       1,
       4
@@ -6152,7 +6152,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.8957,
-    "rating": 7.75783,
+    "rating": 7.75799,
     "bestPlayers": [
       2,
       3
@@ -6160,7 +6160,7 @@
     "thumbnail": "https://cf.geekdo-images.com/MyYxUcb7OdF655rQw1LxLA__small/img/OWXD8Jo9aCWpOhAf2kRRyZPcuOg=/fit-in/200x150/filters:strip_icc()/pic9944332.jpg",
     "type": "teams",
     "description": "Working from the shadows, Mind MGMT once used its psychically-powered agents to put a stop to global crises. However, absolute power corrupts absolutely, and Mind MGMT is now rotting from the inside. To tighten its iron…",
-    "rank": 327,
+    "rank": 326,
     "mechanics": [
       "Cooperative Game",
       "Deduction",
@@ -6185,7 +6185,7 @@
     "maxPlayers": 6,
     "length": 90,
     "weight": 2.2177,
-    "rating": 7.38183,
+    "rating": 7.3819,
     "bestPlayers": [
       4
     ],
@@ -6214,7 +6214,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.2748,
-    "rating": 7.52792,
+    "rating": 7.52785,
     "bestPlayers": [
       4,
       5
@@ -6254,7 +6254,7 @@
     "thumbnail": "https://cf.geekdo-images.com/spgIw75EFPR1TViSoe0Sgg__small/img/u0pi1Re9rklBHIniRSKQ3OpTstg=/fit-in/200x150/filters:strip_icc()/pic8469504.jpg",
     "type": "comp",
     "description": "Your goal in Money! is to trade currencies with the bank and other players so that you end up with more value than anyone else. Each player starts with a hand of six cards from a deck that contains cards in seven…",
-    "rank": 2400,
+    "rank": 2399,
     "mechanics": [
       "Auction / Bidding",
       "Auction: Sealed Bid",
@@ -6273,7 +6273,7 @@
     "maxPlayers": 8,
     "length": 180,
     "weight": 1.6152,
-    "rating": 4.36822,
+    "rating": 4.36818,
     "bestPlayers": [
       1,
       4
@@ -6281,7 +6281,7 @@
     "thumbnail": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__small/img/ezXcyEsHhS9iRxmuGe8SmiLLXlM=/fit-in/200x150/filters:strip_icc()/pic5786795.jpg",
     "type": "comp",
     "description": "Theme Players take the part of land owners, attempting to buy and then develop their land. Income is gained by other players visiting their properties and money is spent when they visit properties belonging to other…",
-    "rank": 32058,
+    "rank": 32066,
     "mechanics": [
       "Auction / Bidding",
       "Auction: English",
@@ -6309,7 +6309,7 @@
     "maxPlayers": 5,
     "length": 15,
     "weight": 1.2979,
-    "rating": 6.37509,
+    "rating": 6.37415,
     "bestPlayers": [
       3,
       4
@@ -6317,7 +6317,7 @@
     "thumbnail": "https://cf.geekdo-images.com/BH5gxOe_ozOtWihuCJ3lYw__small/img/-ah6aI10vhHHbGNCSyeOBya5A1o=/fit-in/200x150/filters:strip_icc()/pic2098412.jpg",
     "type": "comp",
     "description": "From the back of the box: Fast-dealing, card-stealing fun! Enjoy the rollercoaster experience of Monopoly in just 15 minutes! Collect full property sets to win! This is the \"lite\" version of Monopoly Deal Card Game,…",
-    "rank": 3801,
+    "rank": 3807,
     "mechanics": [
       "Hand Management",
       "Set Collection",
@@ -6403,7 +6403,7 @@
     "maxPlayers": 10,
     "length": 5,
     "weight": 1,
-    "rating": 6.22712,
+    "rating": 6.2313,
     "bestPlayers": [
       4,
       5,
@@ -6416,7 +6416,7 @@
     "thumbnail": "https://cf.geekdo-images.com/dj8CKsgh-4k8Bs-hhDOncw__small/img/-k6Hk0O8b7Hr9VnIUzTTpi52NNM=/fit-in/200x150/filters:strip_icc()/pic8929531.jpg",
     "type": "coop",
     "description": "Movie Night is a cooperative game where you and your friends try to think of the perfect movie to watch together. Tap into your collective movie knowledge and come up a movie everyone can agree on — before time runs…",
-    "rank": 13285,
+    "rank": 13224,
     "mechanics": [
       "Cooperative Game"
     ],
@@ -6435,7 +6435,7 @@
     "maxPlayers": 2,
     "length": 45,
     "weight": 2.2609,
-    "rating": 8.0524,
+    "rating": 8.05309,
     "bestPlayers": [
       2
     ],
@@ -6476,7 +6476,7 @@
     "thumbnail": "https://cf.geekdo-images.com/bt7MoX2dNzh3nR4GQ2JyJw__small/img/pw5ZaVfFJ3Qh-4ovCRr1j-WE7Bo=/fit-in/200x150/filters:strip_icc()/pic8446480.jpg",
     "type": "comp",
     "description": "M&uuml; is regarded by many as one of the best offerings in the trick-taking genre. Players reveal cards to declare their bids: the highest bidder becomes the Crown and the second highest bidder is the Shield. Both the…",
-    "rank": 5883,
+    "rank": 5887,
     "mechanics": [
       "Bids As Wagers",
       "Team-Based Game",
@@ -6495,14 +6495,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.4359,
-    "rating": 6.533,
+    "rating": 6.53269,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/Sgg2B7kxtx8fFXz_2mPefA__small/img/LxzvxmsMMitAzuv2nP3m0ko2Cus=/fit-in/200x150/filters:strip_icc()/pic7193695.png",
     "type": "comp",
     "description": "You’ve just taken home your new bookshelf and now it’s time to put your favorite items in the display: books, boardgames, portraits... Who will show the best organized shelfie? During your turn, you must take 1, 2, or 3…",
-    "rank": 2793,
+    "rank": 2796,
     "mechanics": [
       "End Game Bonuses",
       "Pattern Building",
@@ -6520,14 +6520,14 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.5806,
-    "rating": 6.88051,
+    "rating": 6.88023,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/RgAOz0_78OhnjASEVq-gTg__small/img/iqlnwdfMRn1pCR6Q3ZWmPpB5AuQ=/fit-in/200x150/filters:strip_icc()/pic8715055.png",
     "type": "comp",
     "description": "In Mino Dice, first released as Skull King: Das W&uuml;rfelspiel, players try to predict the result of dice battles, and whoever predicts most accurately will come out the winner of the contest. The game includes seven…",
-    "rank": 2815,
+    "rank": 2816,
     "mechanics": [
       "Dice Rolling",
       "Predictive Bid",
@@ -6546,7 +6546,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.3587,
-    "rating": 7.49197,
+    "rating": 7.49222,
     "bestPlayers": [
       3
     ],
@@ -6582,14 +6582,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.8254,
-    "rating": 7.14081,
+    "rating": 7.14184,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/2lXilYYoalwAaU-DiVN8CQ__small/img/EB4T2fjCN4W0bhirADaO8xDWfQI=/fit-in/200x150/filters:strip_icc()/pic7531551.jpg",
     "type": "comp",
     "description": "Travel to the city of Tokyo, Japan, and compete to redraw their metro plans in order to meet the tourist challenges of tomorrow. Each turn in Next Station: Tokyo, you reveal the next station card and draw a subway line…",
-    "rank": 1692,
+    "rank": 1693,
     "mechanics": [
       "Connections",
       "End Game Bonuses",
@@ -6610,7 +6610,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.125,
-    "rating": 7.54567,
+    "rating": 7.54562,
     "bestPlayers": [
       3
     ],
@@ -6652,7 +6652,7 @@
     "thumbnail": "https://cf.geekdo-images.com/pa0kO7-PZkfuqEAvX384oQ__small/img/r6HitXm51jUA9MgnzrObznLnGUM=/fit-in/200x150/filters:strip_icc()/pic5426946.jpg",
     "type": "coop",
     "description": "Night of the Ninja is a fast-paced game of deadly secrets, midnight assassinations, and paper-thin alliances. In Night of the Ninja, your mission is to defeat a rival ninja House ...if you can figure out who they are!…",
-    "rank": 2262,
+    "rank": 2264,
     "mechanics": [
       "Closed Drafting",
       "Hidden Roles",
@@ -6671,8 +6671,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.6256,
-    "rating": 8.47089,
+    "weight": 3.6272,
+    "rating": 8.47102,
     "bestPlayers": [
       4
     ],
@@ -6711,7 +6711,7 @@
     "thumbnail": "https://cf.geekdo-images.com/n-kaK1nLMpck7tn0tBMVaw__small/img/PeSH9G3OCay_OxZWHRVXbwUxbFg=/fit-in/200x150/filters:strip_icc()/pic8708203.png",
     "type": "comp",
     "description": "Crime pays if you’re careful. Still, a bank heist is no easy job. The precious loot is heavily guarded, and each thing you steal leaves a trail of evidence behind. Risk leads to reward if you can cover up the evidence…",
-    "rank": 3789,
+    "rank": 3791,
     "mechanics": [
       "Predictive Bid",
       "Score-and-Reset Game",
@@ -6729,7 +6729,7 @@
     "maxPlayers": 7,
     "length": 20,
     "weight": 1.1296,
-    "rating": 7.07972,
+    "rating": 7.08009,
     "bestPlayers": [
       4,
       5
@@ -6737,7 +6737,7 @@
     "thumbnail": "https://cf.geekdo-images.com/JSAs8aMopjf8P9JXwTMV7w__small/img/j7oqDPsahGkdKQMXbKjYMZ0jmwM=/fit-in/200x150/filters:strip_icc()/pic9005058.png",
     "type": "comp",
     "description": "No Thanks! is a card game designed to be as simple as it is engaging. The rules are simple. Each turn, players have two options: play one of their chips to avoid picking up the current face-up card pick up the face-up…",
-    "rank": 564,
+    "rank": 563,
     "mechanics": [
       "Auction / Bidding",
       "Closed Economy Auction",
@@ -6757,14 +6757,14 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.1321,
-    "rating": 7.622,
+    "rating": 7.62257,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/lbtoLuxIdsY82pJydTZVBQ__small/img/caYZg_oGMJ9bWl4Ot4PEzLa4Pu8=/fit-in/200x150/filters:strip_icc()/pic5069035.jpg",
     "type": "comp",
     "description": "Nokosu Dice is a trick-taking game playing Number Cards and dice in their hand to win mini-games and score points against the other players over multiple rounds. In each trick, each player plays a card or die from their…",
-    "rank": 1092,
+    "rank": 1091,
     "mechanics": [
       "Auction / Bidding",
       "Dice Rolling",
@@ -6793,7 +6793,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Vaj5lqV2t_EpI4Ym8x7G9g__small/img/-zNbITQJTAn0prZ0n1FwBBFx3cw=/fit-in/200x150/filters:strip_icc()/pic9562168.png",
     "type": "comp",
     "description": "In the card game North American Railways, 3-5 players build railroads in the United States. They become directors of up to five different companies and try to acquire a majority of shares. In the end, the player with…",
-    "rank": 6072,
+    "rank": 6073,
     "mechanics": [
       "Auction / Bidding",
       "Stock Holding"
@@ -6812,7 +6812,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 4.1891,
-    "rating": 8.10689,
+    "rating": 8.10713,
     "bestPlayers": [
       3,
       4
@@ -6847,8 +6847,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.7335,
-    "rating": 8.02468,
+    "weight": 3.7329,
+    "rating": 8.02579,
     "bestPlayers": [
       3
     ],
@@ -6880,7 +6880,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 4.6212,
-    "rating": 8.15586,
+    "rating": 8.15619,
     "bestPlayers": [
       3,
       4
@@ -6920,7 +6920,7 @@
     "maxPlayers": 10,
     "length": 10,
     "weight": 1.3804,
-    "rating": 7.02694,
+    "rating": 7.02676,
     "bestPlayers": [
       6,
       7,
@@ -6929,7 +6929,7 @@
     "thumbnail": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__small/img/viW0s_SZmeEo53dKbM84WbVjIaY=/fit-in/200x150/filters:strip_icc()/pic8783294.png",
     "type": "teams",
     "description": "No moderator, no elimination, ten-minute games. One Night Ultimate Werewolf is a fast game for 3-10 players in which everyone gets a role: One of the dastardly Werewolves, the tricky Troublemaker, the helpful Seer, or…",
-    "rank": 700,
+    "rank": 701,
     "mechanics": [
       "Hidden Roles",
       "Role Playing",
@@ -6954,7 +6954,7 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 1.66,
-    "rating": 7.33065,
+    "rating": 7.33066,
     "bestPlayers": [
       2
     ],
@@ -6981,14 +6981,14 @@
     "maxPlayers": 5,
     "length": 25,
     "weight": 1.8333,
-    "rating": 7.9531,
+    "rating": 7.9561,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/o6x7F1SQFiBaPkTCzP7_6Q__small/img/4psKLrZHcKHz1ZTRweAaK81Hg-U=/fit-in/200x150/filters:strip_icc()/pic9266636.jpg",
     "type": "comp",
     "description": "A Brilliant Laser-Based Deduction Challenge! The Aerospace Department has sent us a mission: use laser beams to uncover the hidden positions, directions, and colors of mysterious planet-shaped pieces. By carefully…",
-    "rank": 2936,
+    "rank": 2923,
     "mechanics": [
       "Deduction"
     ],
@@ -7005,14 +7005,14 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 1.8571,
-    "rating": 7.41395,
+    "rating": 7.41317,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/0x7TCH7bCynSQqW3GVc8UA__small/img/gyvDrCC0SJiQ89AUgxxYoXqo_Ng=/fit-in/200x150/filters:strip_icc()/pic8478397.png",
     "type": "comp",
     "description": "Come one, come all to the Silo System, the beating heart of our galaxy, for the race of the decade! We've recruited the best tourists in all the cosmos: travel-hardened explorers who will compete in the ultimate…",
-    "rank": 2955,
+    "rank": 2948,
     "mechanics": [
       "Hand Management",
       "Movement Points",
@@ -7036,7 +7036,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.2237,
-    "rating": 7.08747,
+    "rating": 7.08704,
     "bestPlayers": [
       3,
       4
@@ -7044,7 +7044,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Mf1rHr7R3B5TjqdXPkxRTg__small/img/cAqsbDYx726TvVkl0ofPqaITwTI=/fit-in/200x150/filters:strip_icc()/pic7041211.png",
     "type": "comp",
     "description": "Orichalque is a tense and fast-pace strategy game – similar to a short 4X. Each player has their own Island board to explore and develop. On each turn, they choose a set of one Exploration tile and one Action : recruit…",
-    "rank": 1959,
+    "rank": 1960,
     "mechanics": [
       "Action Drafting",
       "Dice Rolling",
@@ -7067,7 +7067,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 3.0081,
-    "rating": 8.04552,
+    "rating": 8.04553,
     "bestPlayers": [
       4
     ],
@@ -7109,7 +7109,7 @@
     "thumbnail": "https://cf.geekdo-images.com/VTOAey9BsFvxUs3I1VlGIQ__small/img/MioGyOdhAx89WhQ-ujLvM4-Q6z0=/fit-in/200x150/filters:strip_icc()/pic7070031.jpg",
     "type": "comp",
     "description": "The Wise One, immortal keeper of wisdom and knowledge, has sent Demigods endowed with earth-moving power to the far reaches of humanity. In Oros each player acts as one of these Demigods. They must instruct their…",
-    "rank": 2472,
+    "rank": 2473,
     "mechanics": [
       "Grid Movement",
       "Square Grid",
@@ -7130,7 +7130,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 2.8791,
-    "rating": 7.96937,
+    "rating": 7.96854,
     "bestPlayers": [
       3,
       4
@@ -7138,7 +7138,7 @@
     "thumbnail": "https://cf.geekdo-images.com/YI9u0dAufZ34y24fJc3nFQ__small/img/Eonn22Ork8DbdcONR4i4vfmV8h8=/fit-in/200x150/filters:strip_icc()/pic6417261.jpg",
     "type": "comp",
     "description": "Ostia is a strategy game for 1-4 players. Players lead a large fleet to explore the ocean, trade and develop the port. Make good use of the Mancala system to strengthen your personal board and aim for the highest honor!…",
-    "rank": 1098,
+    "rank": 1094,
     "mechanics": [
       "Contracts",
       "End Game Bonuses",
@@ -7163,8 +7163,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.6959,
-    "rating": 7.94941,
+    "weight": 3.6952,
+    "rating": 7.9493,
     "bestPlayers": [
       2,
       4
@@ -7193,14 +7193,14 @@
     "maxPlayers": 5,
     "length": 40,
     "weight": 2.0385,
-    "rating": 7.09515,
+    "rating": 7.09491,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/-s_z7CrUOywLKfc-2OznRg__small/img/k98i12tmvXLaWKdirIMtXr6RtaM=/fit-in/200x150/filters:strip_icc()/pic8170512.jpg",
     "type": "comp",
     "description": "In Panda Spin, each player attempts to be the first to rid their hand of cards, collecting bamboo in the process to keep their pandas well fed. In more detail, Panda Spin is a climbing game played with a special deck of…",
-    "rank": 2166,
+    "rank": 2165,
     "mechanics": [
       "Hand Management",
       "Ladder Climbing",
@@ -7219,8 +7219,8 @@
     "minPlayers": 1,
     "maxPlayers": 5,
     "length": 60,
-    "weight": 2.1323,
-    "rating": 7.60111,
+    "weight": 2.1321,
+    "rating": 7.6008,
     "bestPlayers": [
       3
     ],
@@ -7253,7 +7253,7 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 30,
-    "weight": 1.6001,
+    "weight": 1.6003,
     "rating": 7.57405,
     "bestPlayers": [
       2
@@ -7294,7 +7294,7 @@
     "thumbnail": "https://cf.geekdo-images.com/285LclstGQ_04jKk9JZgjA__small/img/UG06vqmAYongzvUeHYQQLh7aEcg=/fit-in/200x150/filters:strip_icc()/pic8377382.png",
     "type": "comp",
     "description": "Welcome back to the Rococo era! Louis XV reigns in France and is hosting a grand festival in the gardens of Versailles. Everyone is clamoring for you to provide tantalizing and delicious pastries for the event. This…",
-    "rank": 6786,
+    "rank": 6787,
     "mechanics": [
       "Action Retrieval",
       "Area Majority / Influence",
@@ -7343,7 +7343,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 1.0435,
-    "rating": 7.22406,
+    "rating": 7.22395,
     "bestPlayers": [
       4,
       5
@@ -7370,7 +7370,7 @@
     "maxPlayers": 5,
     "length": 40,
     "weight": 1.3077,
-    "rating": 7.34275,
+    "rating": 7.34219,
     "bestPlayers": [
       4,
       5
@@ -7378,7 +7378,7 @@
     "thumbnail": "https://cf.geekdo-images.com/UMtB1Fb4PxWdzbzscYbOmg__small/img/YCGbdR78JCOjEosQHLfdmbADYYo=/fit-in/200x150/filters:strip_icc()/pic8873948.jpg",
     "type": "comp",
     "description": "Bide your time, but don't wait too long—you won't get any candy! In Pi&ntilde;atas, you want to take tricks as late as you can. Once you take three tricks, you're out of the round. But, you get points for how many…",
-    "rank": 3310,
+    "rank": 3305,
     "mechanics": [
       "Trick-taking"
     ],
@@ -7426,7 +7426,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 1.2403,
-    "rating": 7.08954,
+    "rating": 7.08974,
     "bestPlayers": [
       2
     ],
@@ -7454,7 +7454,7 @@
     "maxPlayers": 6,
     "length": 80,
     "weight": 2.2605,
-    "rating": 7.75033,
+    "rating": 7.74997,
     "bestPlayers": [
       4
     ],
@@ -7500,8 +7500,8 @@
     "minPlayers": 2,
     "maxPlayers": 12,
     "length": 15,
-    "weight": 1.1017,
-    "rating": 6.62325,
+    "weight": 1.1,
+    "rating": 6.62355,
     "bestPlayers": [
       6,
       8
@@ -7530,15 +7530,15 @@
     "minPlayers": 1,
     "maxPlayers": 5,
     "length": 30,
-    "weight": 1.9429,
-    "rating": 7.08544,
+    "weight": 1.9444,
+    "rating": 7.08349,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/J7_O8J6IU38a-NS9WMD_2A__small/img/cjMFqmB0fuofRIcQMynj1r5jKZs=/fit-in/200x150/filters:strip_icc()/pic8514367.png",
     "type": "comp",
     "description": "From the team that brought you the card games Point Salad and Point City, Point Galaxy is a fast card-drafting, sequence-building game for the whole family! Point Galaxy takes the same simple concept of drafting cards…",
-    "rank": 2697,
+    "rank": 2689,
     "mechanics": [
       "End Game Bonuses",
       "Market",
@@ -7564,7 +7564,7 @@
     "maxPlayers": 6,
     "length": 120,
     "weight": 3.2444,
-    "rating": 7.79545,
+    "rating": 7.79548,
     "bestPlayers": [
       4,
       5
@@ -7596,7 +7596,7 @@
     "maxPlayers": 5,
     "length": 100,
     "weight": 3.2389,
-    "rating": 7.48771,
+    "rating": 7.48779,
     "bestPlayers": [
       5
     ],
@@ -7624,7 +7624,7 @@
     "maxPlayers": 4,
     "length": 40,
     "weight": 1.5567,
-    "rating": 7.43462,
+    "rating": 7.43458,
     "bestPlayers": [
       2,
       3
@@ -7654,8 +7654,8 @@
     "minPlayers": 3,
     "maxPlayers": 5,
     "length": 45,
-    "weight": 1.5497,
-    "rating": 7.30607,
+    "weight": 1.5461,
+    "rating": 7.30597,
     "bestPlayers": [
       5
     ],
@@ -7682,7 +7682,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.945,
-    "rating": 7.79865,
+    "rating": 7.79868,
     "bestPlayers": [
       4
     ],
@@ -7716,7 +7716,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 1.94,
-    "rating": 7.72267,
+    "rating": 7.72278,
     "bestPlayers": [
       2,
       4
@@ -7753,7 +7753,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.3018,
-    "rating": 7.72642,
+    "rating": 7.72688,
     "bestPlayers": [
       3,
       4
@@ -7784,7 +7784,7 @@
     "maxPlayers": 4,
     "length": 80,
     "weight": 2.5678,
-    "rating": 7.71542,
+    "rating": 7.71548,
     "bestPlayers": [
       3
     ],
@@ -7811,14 +7811,14 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.7377,
-    "rating": 7.44569,
+    "rating": 7.44483,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/yTbY__1knIb6nnekvUHGkw__small/img/m1JE8msKppM_dhkvocj1GlHHyTU=/fit-in/200x150/filters:strip_icc()/pic8296003.png",
     "type": "comp",
     "description": "Railroad Tiles, a sequel to the roll-and-write series Railroad Ink, is a quick-playing tile placement game in which you pick tiles and place routes to build an interconnected community. The game is played over eight…",
-    "rank": 1606,
+    "rank": 1605,
     "mechanics": [
       "Connections",
       "Map Addition",
@@ -7838,8 +7838,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 120,
-    "weight": 3.2,
-    "rating": 7.81292,
+    "weight": 3.1967,
+    "rating": 7.81507,
     "bestPlayers": [
       3,
       4
@@ -7847,7 +7847,7 @@
     "thumbnail": "https://cf.geekdo-images.com/HLf1dKFTM4y7EwdQubbazQ__small/img/yFsR_l7zagtOjSmxVKqZlegRpo8=/fit-in/200x150/filters:strip_icc()/pic8951049.png",
     "type": "comp",
     "description": "In the late 19th century, during the early Meiji era, Japan opened its first railway line between Shimbashi and Yokohama. This new mode of transportation sparked a railway boom across the country. Local entrepreneurs,…",
-    "rank": 1555,
+    "rank": 1549,
     "mechanics": [
       "Auction / Bidding",
       "End Game Bonuses",
@@ -7869,14 +7869,14 @@
     "maxPlayers": 4,
     "length": 75,
     "weight": 2.9038,
-    "rating": 7.7183,
+    "rating": 7.71827,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/hR5sxxqNY3gjvLwifaqRww__small/img/dPZ7zqlIVCt4xiWfISkpujiwKwk=/fit-in/200x150/filters:strip_icc()/pic3646165.jpg",
     "type": "comp",
     "description": "Through tactics and karma to wealth and fame. In 16th century India, the powerful empire of the Great Moguls rises between the Indus and the Ganges rivers. Taking on the role of rajas and ranis – the country's…",
-    "rank": 171,
+    "rank": 172,
     "mechanics": [
       "Connections",
       "Dice Rolling",
@@ -7908,7 +7908,7 @@
     "thumbnail": "https://cf.geekdo-images.com/mOgd_-17Xz1XFI57myJOgg__small/img/m81hys794oDD4algyqkzUtVs4fg=/fit-in/200x150/filters:strip_icc()/pic9160486.jpg",
     "type": "comp",
     "description": "Tensions are high in the town of Rattlesnake. The sun beats down and tempers fray. Two figures start moving, hands flashing to the pistols at their hips… The first shot rings out. Trade lead with explosive card combos…",
-    "rank": 8001,
+    "rank": 8002,
     "mechanics": [
       "Deck, Bag, and Pool Building",
       "Hand Management"
@@ -7935,7 +7935,7 @@
     "thumbnail": "https://cf.geekdo-images.com/0nI7uz_rrPKxYswLOraWgA__small/img/X4JiFtSWMieLC7gUEB5oLxxvTFk=/fit-in/200x150/filters:strip_icc()/pic8204657.png",
     "type": "comp",
     "description": "Snow White, The Little Mermaid, Cinderella, and many other legendary princesses are celebrating a five-day party. The prince charmings, who have not been invited, will try to infiltrate the ball to propose marriage to…",
-    "rank": 4450,
+    "rank": 4454,
     "mechanics": [
       "Events",
       "Trick-taking",
@@ -7953,7 +7953,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 1.9834,
-    "rating": 7.76379,
+    "rating": 7.76457,
     "bestPlayers": [
       3
     ],
@@ -7983,8 +7983,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 80,
-    "weight": 2.8206,
-    "rating": 7.65347,
+    "weight": 2.8229,
+    "rating": 7.65363,
     "bestPlayers": [
       3,
       4
@@ -8015,14 +8015,14 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.9565,
-    "rating": 7.47554,
+    "rating": 7.47724,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/Ud-rxafKVr_JP9utI77--A__small/img/SHViTbr2KBdGYu4aNfWpZx8i7Uo=/fit-in/200x150/filters:strip_icc()/pic8143724.jpg",
     "type": "comp",
     "description": "Despite covering less than 1% of the ocean floor, coral reefs are estimated to be home to about 25% of all marine species. Unfortunately, these vibrant underwater cities are dying. Climate change and its effect of…",
-    "rank": 3140,
+    "rank": 3138,
     "mechanics": [
       "Area Majority / Influence",
       "Connections",
@@ -8048,14 +8048,14 @@
     "maxPlayers": 10,
     "length": 30,
     "weight": 1.5921,
-    "rating": 7.18452,
+    "rating": 7.18453,
     "bestPlayers": [
       7
     ],
     "thumbnail": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__small/img/5lDn1W82rlLXtVG7nPIYR9Orn-4=/fit-in/200x150/filters:strip_icc()/pic2576459.jpg",
     "type": "teams",
     "description": "The Empire must fall. Our mission must succeed. By destroying their key bases, we will shatter Imperial strength and liberate our people. Yet spies have infiltrated our ranks, ready for sabotage. We must unmask them. In…",
-    "rank": 485,
+    "rank": 486,
     "mechanics": [
       "Hidden Roles",
       "Memory",
@@ -8084,7 +8084,7 @@
     "maxPlayers": 10,
     "length": 30,
     "weight": 1.7415,
-    "rating": 7.48915,
+    "rating": 7.48889,
     "bestPlayers": [
       1,
       2,
@@ -8126,7 +8126,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.4762,
-    "rating": 8.03753,
+    "rating": 8.03767,
     "bestPlayers": [
       3
     ],
@@ -8159,7 +8159,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.3087,
-    "rating": 6.76931,
+    "rating": 6.7693,
     "bestPlayers": [
       4,
       5
@@ -8167,7 +8167,7 @@
     "thumbnail": "https://cf.geekdo-images.com/pW9fJpYKB2SN-oY5HAibGA__small/img/Wq4Jhd4uAeWdxHL8cVECKREiFGE=/fit-in/200x150/filters:strip_icc()/pic9261801.png",
     "type": "comp",
     "description": "This Reiner Knizia game casts players in the roles of dukes who are trying to establish duchies along the banks of the Rhine River. Players hold a hand of cards that correspond to numbered plots on each river bank, and…",
-    "rank": 2809,
+    "rank": 2810,
     "mechanics": [
       "Area Majority / Influence",
       "Enclosure",
@@ -8195,7 +8195,7 @@
     "thumbnail": "https://cf.geekdo-images.com/N7lILiBx-N6YVOtApvLKHQ__small/img/9YGgeXnDpf6WL-PUtQn96y236ms=/fit-in/200x150/filters:strip_icc()/pic9020556.png",
     "type": "comp",
     "description": "Set during the Edo Period of Japan, play as a daimyo - or feudal lord - overseeing a personal province board that begins as a wild, old growth forest. Over the course of five rounds, each player will determine the path…",
-    "rank": 13604,
+    "rank": 13606,
     "mechanics": [
       "Auction / Bidding",
       "Simultaneous Action Selection",
@@ -8210,7 +8210,7 @@
     "maxPlayers": 5,
     "length": 120,
     "weight": 3.2974,
-    "rating": 7.74884,
+    "rating": 7.74858,
     "bestPlayers": [
       4,
       5
@@ -8254,14 +8254,14 @@
     "maxPlayers": 6,
     "length": 120,
     "weight": 2.0592,
-    "rating": 5.60878,
+    "rating": 5.60851,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/Oem1TTtSgxOghRFCoyWRPw__small/img/5cltSV60oVvjL3Ag_KTJbmTdU6w=/fit-in/200x150/filters:strip_icc()/pic4916782.jpg",
     "type": "comp",
     "description": "Possibly the most popular, mass market war game. The goal is conquest of the world. Each player's turn consists of: - gaining reinforcements through number of territories held, control of every territory on each…",
-    "rank": 30940,
+    "rank": 30954,
     "mechanics": [
       "Area Majority / Influence",
       "Area Movement",
@@ -8285,8 +8285,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 90,
-    "weight": 3.8447,
-    "rating": 8.06838,
+    "weight": 3.8452,
+    "rating": 8.06841,
     "bestPlayers": [
       4
     ],
@@ -8335,7 +8335,7 @@
     "thumbnail": "https://cf.geekdo-images.com/fniGG1iJgOdtIg0f_7sXSw__small/img/b7VsxDFt_WSKhle-ZJE0wvJEf00=/fit-in/200x150/filters:strip_icc()/pic9438455.png",
     "type": "comp",
     "description": "In Rosalie, players are aspiring rose breeders competing to build the most magnificent rose garden and earn renown as the finest nursery grower in town. Each player begins with a small plot of land and a dream. Over the…",
-    "rank": 18650,
+    "rank": 18654,
     "mechanics": [
       "Action Drafting",
       "Automatic Resource Growth",
@@ -8365,14 +8365,14 @@
     "maxPlayers": 5,
     "length": 40,
     "weight": 2.2162,
-    "rating": 7.05386,
+    "rating": 7.05606,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/oBvx0LBSv-_cACGZOK_J9Q__small/img/tbpZRMmh0JlRqyywGFflBCKfgBM=/fit-in/200x150/filters:strip_icc()/pic8426382.jpg",
     "type": "comp",
     "description": "Craft unique, transparent cards in this shedding game where you uncover ancient ruins and find treasure. On your turn, upgrade a card and play it. Upgrades can stack into wild, game-altering combinations (like a card…",
-    "rank": 2244,
+    "rank": 2238,
     "mechanics": [
       "Hand Management",
       "Ladder Climbing",
@@ -8401,7 +8401,7 @@
     "thumbnail": "https://cf.geekdo-images.com/ofXqaJPeQvDlXWUWhVUE7A__small/img/D4qB56UFVjdfZzQw-KvDvKtzFXg=/fit-in/200x150/filters:strip_icc()/pic9278538.jpg",
     "type": "comp",
     "description": "Rurik: Second Edition is an immersive euro-style realm-building game set during the turbulent succession crisis of 1015, bringing to life the culture, and political intrigue of Kyivan Rus’. Designed by Stanislav…",
-    "rank": 20963,
+    "rank": 20966,
     "mechanics": [
       "Area Majority / Influence",
       "Area Movement",
@@ -8428,7 +8428,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.9229,
-    "rating": 7.46907,
+    "rating": 7.46897,
     "bestPlayers": [
       2
     ],
@@ -8461,15 +8461,15 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 20,
-    "weight": 2.1944,
-    "rating": 7.23768,
+    "weight": 2.1927,
+    "rating": 7.23678,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/WdYRHQ_ILHTV_ECMGF27Gw__small/img/y8Hlu0-CQDQAO6d6zM8YJ3dVevI=/fit-in/200x150/filters:strip_icc()/pic7267575.jpg",
     "type": "coop",
     "description": "Strap up your piratical boots, and navigate your ship through turbulent waters in Sail, a co-operative trick-taking game for two players. Reach the end of this dangerous deep end, and avoid taking damage from the Kraken…",
-    "rank": 943,
+    "rank": 945,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -8494,7 +8494,7 @@
     "maxPlayers": 4,
     "length": 180,
     "weight": 4.2629,
-    "rating": 7.9379,
+    "rating": 7.93862,
     "bestPlayers": [
       3
     ],
@@ -8530,8 +8530,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 20,
-    "weight": 1.7198,
-    "rating": 7.32523,
+    "weight": 1.7201,
+    "rating": 7.32518,
     "bestPlayers": [
       2
     ],
@@ -8562,14 +8562,14 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.6056,
-    "rating": 7.03634,
+    "rating": 7.03669,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/QD6cUAqqtrrFfLmTCLAxaw__small/img/1ti9n-YcFhLb5w0X9FXqLfnIMzw=/fit-in/200x150/filters:strip_icc()/pic8456198.png",
     "type": "comp",
     "description": "Embark on a journey to the 14th century where the Kingdom of Sardegna is on the brink of greatness! Ambitious nobility vie for control, aiming to leave their mark as the most influential Sardenians of all. Command…",
-    "rank": 2221,
+    "rank": 2220,
     "mechanics": [
       "Action Retrieval",
       "Area Majority / Influence",
@@ -8588,14 +8588,14 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 1.671,
-    "rating": 7.34882,
+    "rating": 7.34869,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/69mwXe7c6HNYmT6S35Y4zg__small/img/97DW-2XWDrSSkgy3XnUJ7f7tLiQ=/fit-in/200x150/filters:strip_icc()/pic2932872.jpg",
     "type": "comp",
     "description": "In Schotten Totten, nine boundary stones lie between you and your opponent. In front of each, you build poker-like formations of three cards on a side. Whoever plays the higher-ranking formation wins the stone. And in a…",
-    "rank": 443,
+    "rank": 444,
     "mechanics": [
       "Card Play Conflict Resolution",
       "Hand Management",
@@ -8615,7 +8615,7 @@
     "maxPlayers": 5,
     "length": 20,
     "weight": 1.399,
-    "rating": 7.76398,
+    "rating": 7.76395,
     "bestPlayers": [
       4
     ],
@@ -8640,7 +8640,7 @@
     "maxPlayers": 5,
     "length": 115,
     "weight": 3.45,
-    "rating": 8.09007,
+    "rating": 8.08999,
     "bestPlayers": [
       4
     ],
@@ -8681,8 +8681,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 45,
-    "weight": 1.5018,
-    "rating": 7.50764,
+    "weight": 1.5009,
+    "rating": 7.50753,
     "bestPlayers": [
       2
     ],
@@ -8713,7 +8713,7 @@
     "maxPlayers": 4,
     "length": 75,
     "weight": 2.4266,
-    "rating": 7.87966,
+    "rating": 7.87975,
     "bestPlayers": [
       2,
       3,
@@ -8745,7 +8745,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.7839,
-    "rating": 7.32784,
+    "rating": 7.32769,
     "bestPlayers": [
       2
     ],
@@ -8777,7 +8777,7 @@
     "maxPlayers": 10,
     "length": 45,
     "weight": 1.7351,
-    "rating": 7.47918,
+    "rating": 7.47923,
     "bestPlayers": [
       8,
       10
@@ -8812,14 +8812,14 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 1.9474,
-    "rating": 6.8646,
+    "rating": 6.86352,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/ASfodd97x0-Y0i3JG29Pfg__small/img/xFFFPGA0pS1MuN_Cj1ZV0Map1T8=/fit-in/200x150/filters:strip_icc()/pic8074402.jpg",
     "type": "comp",
     "description": "The latest edition of the Seers Catalog has everything you need for stopping werewolves. Can you limit yourself to the essentials in time to save the village? Seers Catalog is an almost-shedding card game in which each…",
-    "rank": 4061,
+    "rank": 4067,
     "mechanics": [
       "Hand Management",
       "Ladder Climbing",
@@ -8839,7 +8839,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.9397,
-    "rating": 8.00784,
+    "rating": 8.00793,
     "bestPlayers": [
       3,
       4
@@ -8847,7 +8847,7 @@
     "thumbnail": "https://cf.geekdo-images.com/XE4S_nXyHVvld2BOrDmA7Q__small/img/DAbZgOJbckBSg9Qq8rpdEhzpq_I=/fit-in/200x150/filters:strip_icc()/pic7897060.jpg",
     "type": "comp",
     "description": "A permanent base is being built in the Shackleton crater at the Moon's South Pole. You're leading one of the space agencies that are working together to expand their presence on the base, while at the same time the…",
-    "rank": 333,
+    "rank": 332,
     "mechanics": [
       "Area Majority / Influence",
       "Contracts",
@@ -8870,14 +8870,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.75,
-    "rating": 7.13398,
+    "rating": 7.12577,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/wWBsf6pf9v-H7IW-l6VItA__small/img/AUAxG5IxkaP7k_p82bn_U_owwC0=/fit-in/200x150/filters:strip_icc()/pic9590834.jpg",
     "type": "comp",
     "description": "In Shards of Creation, harness the primal forces of Brandon Sanderson's Cosmere! This innovative trick-taking game is designed for players of all skill levels. Every Shard is an aspect of divinity: Autonomy,…",
-    "rank": 8223,
+    "rank": 8225,
     "mechanics": [
       "Set Collection",
       "Trick-taking",
@@ -8896,7 +8896,7 @@
     "maxPlayers": 9,
     "length": 180,
     "weight": 3.5496,
-    "rating": 7.74974,
+    "rating": 7.75003,
     "bestPlayers": [
       5,
       6
@@ -8904,7 +8904,7 @@
     "thumbnail": "https://cf.geekdo-images.com/3V1Nmee3P4qSpVmWO9uGgw__small/img/ptUAPVk_LoqX7qDUt7ngtDXe-Qw=/fit-in/200x150/filters:strip_icc()/pic4981297.jpg",
     "type": "comp",
     "description": "Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant is a singularly unique trading and negotiation game for 4-9 players. Over the course of the game, each race must trade and negotiate with the rest to…",
-    "rank": 401,
+    "rank": 402,
     "mechanics": [
       "Auction: Sealed Bid",
       "Hidden Victory Points",
@@ -8932,14 +8932,14 @@
     "maxPlayers": 8,
     "length": 25,
     "weight": 1.1667,
-    "rating": 7.20285,
+    "rating": 7.20927,
     "bestPlayers": [
       8
     ],
     "thumbnail": "https://cf.geekdo-images.com/HzpcSdPkYdYvujz137VspA__small/img/jJdPrhnhI_mQru2iRSuFPGdVAk0=/fit-in/200x150/filters:strip_icc()/pic9496662.jpg",
     "type": "comp",
     "description": "What's the size of a mermaid's fin? What's the size of a bowling pin? Let's find out! In Size Wise you estimate the sizes of objects, but there’s no right answer. You simply need to think like the other players to prove…",
-    "rank": 7617,
+    "rank": 7565,
     "mechanics": [
       "Team-Based Game"
     ],
@@ -8954,8 +8954,8 @@
     "minPlayers": 3,
     "maxPlayers": 6,
     "length": 45,
-    "weight": 1.1206,
-    "rating": 7.16399,
+    "weight": 1.1218,
+    "rating": 7.16404,
     "bestPlayers": [
       1,
       5,
@@ -8986,8 +8986,8 @@
     "minPlayers": 2,
     "maxPlayers": 8,
     "length": 30,
-    "weight": 1.7344,
-    "rating": 7.52484,
+    "weight": 1.7324,
+    "rating": 7.5252,
     "bestPlayers": [
       4,
       5,
@@ -9017,7 +9017,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 2.9111,
-    "rating": 8.60224,
+    "rating": 8.60179,
     "bestPlayers": [
       2,
       4
@@ -9051,8 +9051,8 @@
     "minPlayers": 3,
     "maxPlayers": 6,
     "length": 30,
-    "weight": 1.1261,
-    "rating": 7.5883,
+    "weight": 1.1256,
+    "rating": 7.58869,
     "bestPlayers": [
       3,
       4
@@ -9078,14 +9078,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.1596,
-    "rating": 4.56381,
+    "rating": 4.56428,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/zV33y_kLzvOuGz1_r1DWNA__small/img/BDEzpnC1LDvDFqLIIbe5qAz1W4Q=/fit-in/200x150/filters:strip_icc()/pic8204421.jpg",
     "type": "comp",
     "description": "Slide Pursuit Game Race your four game pieces from Start around the board to your Home in this Pachisi type game. By turning over a card from the draw deck and following its instructions, players move their pieces…",
-    "rank": 32049,
+    "rank": 32057,
     "mechanics": [
       "Roll / Spin and Move",
       "Take That"
@@ -9102,7 +9102,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.1425,
-    "rating": 7.53823,
+    "rating": 7.53837,
     "bestPlayers": [
       3,
       4
@@ -9160,8 +9160,8 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 30,
-    "weight": 1.7733,
-    "rating": 7.42152,
+    "weight": 1.773,
+    "rating": 7.42159,
     "bestPlayers": [
       3
     ],
@@ -9189,14 +9189,14 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.2303,
-    "rating": 6.72924,
+    "rating": 6.72923,
     "bestPlayers": [
       6
     ],
     "thumbnail": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__small/img/sPJVWjzGcEpiseZGdoD6HNR9nRI=/fit-in/200x150/filters:strip_icc()/pic2453926.jpg",
     "type": "teams",
     "description": "Spyfall is a party game unlike any other, one in which you get to be a spy and try to understand what's going on around you. It's really simple! Spyfall is played over several rounds, and at the start of each round all…",
-    "rank": 1152,
+    "rank": 1153,
     "mechanics": [
       "Acting",
       "Communication Limits",
@@ -9223,7 +9223,7 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 1.9107,
-    "rating": 7.54806,
+    "rating": 7.54798,
     "bestPlayers": [
       2
     ],
@@ -9258,7 +9258,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.1198,
-    "rating": 7.41575,
+    "rating": 7.41589,
     "bestPlayers": [
       4,
       5,
@@ -9267,7 +9267,7 @@
     "thumbnail": "https://cf.geekdo-images.com/T7CvF_oFrEMNgS0Eyrbr5g__small/img/8ebaZ-3iSTwY0mvlc8FFULp8B4k=/fit-in/200x150/filters:strip_icc()/pic2537618.jpg",
     "type": "comp",
     "description": "Stockpile is an economic board game that combines the traditional stockholding strategy of buy low, sell high with several additional mechanisms to create a fast-paced, engaging and interactive experience. In Stockpile,…",
-    "rank": 571,
+    "rank": 572,
     "mechanics": [
       "Auction / Bidding",
       "Auction: Fixed Placement",
@@ -9292,14 +9292,14 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.2143,
-    "rating": 6.90705,
+    "rating": 6.90781,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/_oIGFfPMAa0gHWNy7kJp7g__small/img/sDjXtzwxUmWreaMwHw8ofJaCaKc=/fit-in/200x150/filters:strip_icc()/pic7618281.jpg",
     "type": "comp",
     "description": "Outcooperate the competition! Surfosaurus MAX's cards come in seven suits, with values from 01 to 12. The higher a card's value, the fewer victory points are on it. When it is your turn, you play a single hand card and…",
-    "rank": 3106,
+    "rank": 3104,
     "mechanics": [
       "Betting and Bluffing",
       "Set Collection"
@@ -9318,14 +9318,14 @@
     "maxPlayers": 4,
     "length": 200,
     "weight": 4.2077,
-    "rating": 8.20998,
+    "rating": 8.20893,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/qmCyTIgGhdSON0bMUk8qjQ__small/img/7NwXv2G1UPErGTvHHm-R6wdYsoY=/fit-in/200x150/filters:strip_icc()/pic8329173.jpg",
     "type": "comp",
     "description": "Welcome to “Sweet Lands”, the kingdom of delightful confections! The former king has succumbed to his gluttonous love for sweets, leaving behind a final decree. Summoned by this royal edict, you and your fellow players…",
-    "rank": 836,
+    "rank": 833,
     "mechanics": [
       "Hexagon Grid",
       "Solo / Solitaire Game",
@@ -9357,7 +9357,7 @@
     "thumbnail": "https://cf.geekdo-images.com/0WmXXnvravcDiiQvJum0xA__small/img/3x8ADI1ZjsvXVziRdeGFOWLbZJ0=/fit-in/200x150/filters:strip_icc()/pic6428410.jpg",
     "type": "comp",
     "description": "Set in ancient Mesopotamia, a cradle of civilization, at a time when the location of Ur was a coastal region, players work to build the Great City of Ur, expand its districts, and establish themselves as powerful…",
-    "rank": 1935,
+    "rank": 1936,
     "mechanics": [
       "Action Queue",
       "Area Majority / Influence",
@@ -9381,7 +9381,7 @@
     "maxPlayers": 10,
     "length": 20,
     "weight": 1.1976,
-    "rating": 6.32383,
+    "rating": 6.32425,
     "bestPlayers": [
       1,
       6,
@@ -9390,7 +9390,7 @@
     "thumbnail": "https://cf.geekdo-images.com/TdOB9V-wTf0LenXk8QWo-A__small/img/FU6jPnm6yzKxH8au69ZAJwC2wpY=/fit-in/200x150/filters:strip_icc()/pic8377520.jpg",
     "type": "teams",
     "description": "In the party game Taboo, you're trying to give clues to your teammates so that they'll guess a particular word, but you can't say just anything you like. Some clues are off limits! When you're the active player, hold…",
-    "rank": 2522,
+    "rank": 2524,
     "mechanics": [
       "Communication Limits",
       "Team-Based Game"
@@ -9409,14 +9409,14 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.3902,
-    "rating": 6.65579,
+    "rating": 6.65523,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/yJpVLQv5HdzV-0i5F3dF5g__small/img/DFwg5rs2sFfKEnRydOV7deLTvQY=/fit-in/200x150/filters:strip_icc()/pic8758068.jpg",
     "type": "comp",
     "description": "It’s all connected! In this sneakily strategic card game, players flip, twist, and turn their cards to align and cover their opponents’ shapes with matching squares, triangles, and rectangles. With an ever-growing…",
-    "rank": 2747,
+    "rank": 2748,
     "mechanics": [
       "Area Majority / Influence",
       "Connections",
@@ -9443,7 +9443,7 @@
     "maxPlayers": 2,
     "length": 15,
     "weight": 2.1197,
-    "rating": 7.57447,
+    "rating": 7.57432,
     "bestPlayers": [
       2
     ],
@@ -9473,7 +9473,7 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.7871,
-    "rating": 7.72149,
+    "rating": 7.72221,
     "bestPlayers": [
       3,
       4
@@ -9481,7 +9481,7 @@
     "thumbnail": "https://cf.geekdo-images.com/h6Bg4PZkapMB-fYfugoBrw__small/img/VZJFm572UpCvVpityT6iywOmlQU=/fit-in/200x150/filters:strip_icc()/pic8751380.png",
     "type": "coop",
     "description": "Take Time is a cooperative game where players either win or lose together. To succeed, you must strategically play 12 cards facedown around a Clock, following specific rules for each Test. You can work together through…",
-    "rank": 454,
+    "rank": 453,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -9500,8 +9500,8 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 60,
-    "weight": 2.3447,
-    "rating": 7.5839,
+    "weight": 2.3443,
+    "rating": 7.58393,
     "bestPlayers": [
       2
     ],
@@ -9532,7 +9532,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.0712,
-    "rating": 7.65781,
+    "rating": 7.65742,
     "bestPlayers": [
       3
     ],
@@ -9562,7 +9562,7 @@
     "maxPlayers": 12,
     "length": 30,
     "weight": 1.0566,
-    "rating": 7.72308,
+    "rating": 7.72288,
     "bestPlayers": [
       12,
       12
@@ -9590,7 +9590,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.098,
-    "rating": 7.62877,
+    "rating": 7.62659,
     "bestPlayers": [
       2,
       3
@@ -9598,7 +9598,7 @@
     "thumbnail": "https://cf.geekdo-images.com/8L5T9-_xGX5lFF-VlU77lA__small/img/Ko_vq3IV2pLJpheMWpRfydTwNhk=/fit-in/200x150/filters:strip_icc()/pic7880987.jpg",
     "type": "comp",
     "description": "Tenby is one of the most beautiful towns in Wales. Wander our colourful streets, walk along our piers with some scrumptious fish and chips, and relax on our stunning beaches with a nice cold ice cream and a warm feeling…",
-    "rank": 1460,
+    "rank": 1462,
     "mechanics": [
       "Action Drafting",
       "Open Drafting",
@@ -9618,7 +9618,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.8729,
-    "rating": 7.10895,
+    "rating": 7.10877,
     "bestPlayers": [
       3,
       4,
@@ -9627,7 +9627,7 @@
     "thumbnail": "https://cf.geekdo-images.com/vtUlmpCE_ij4Us9hOPPcZw__small/img/N1F2Aeld8k0SuCgpgWlOaruXD4A=/fit-in/200x150/filters:strip_icc()/pic6896566.png",
     "type": "comp",
     "description": "Terra Nova is a simplified version of the strategy game Terra Mystica. In the game, up to four players each control one of ten factions, each with different abilities. Compete against one another to explore new…",
-    "rank": 1772,
+    "rank": 1773,
     "mechanics": [
       "Chaining",
       "Hexagon Grid",
@@ -9677,8 +9677,8 @@
     "minPlayers": 1,
     "maxPlayers": 5,
     "length": 120,
-    "weight": 3.2749,
-    "rating": 8.32721,
+    "weight": 3.2746,
+    "rating": 8.32713,
     "bestPlayers": [
       3
     ],
@@ -9721,7 +9721,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.9288,
-    "rating": 7.62849,
+    "rating": 7.62859,
     "bestPlayers": [
       2,
       3
@@ -9761,7 +9761,7 @@
     "maxPlayers": 2,
     "length": 30,
     "weight": 2.339,
-    "rating": 7.32288,
+    "rating": 7.32259,
     "bestPlayers": [
       2
     ],
@@ -9791,7 +9791,7 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.1538,
-    "rating": 7.13691,
+    "rating": 7.13889,
     "bestPlayers": [
       4,
       5
@@ -9799,7 +9799,7 @@
     "thumbnail": "https://cf.geekdo-images.com/f05Ep10b3StPqbWLRKYC1A__small/img/416c8CvhMr81RMODledWUsJ74ic=/fit-in/200x150/filters:strip_icc()/pic8000153.jpg",
     "type": "comp",
     "description": "That's Not a Hat: Pop Culture features new items that you are sure to forget as you pass gifts around the table and try to remember who has what. Additionally, 30 special cards are included for increased interaction.",
-    "rank": 3575,
+    "rank": 3570,
     "mechanics": [
       "Memory"
     ],
@@ -9854,7 +9854,7 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.3429,
-    "rating": 7.05504,
+    "rating": 7.05467,
     "bestPlayers": [
       4
     ],
@@ -9879,7 +9879,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.1583,
-    "rating": 7.20547,
+    "rating": 7.20567,
     "bestPlayers": [
       3
     ],
@@ -9911,7 +9911,7 @@
     "maxPlayers": 6,
     "length": 15,
     "weight": 1.0989,
-    "rating": 6.19709,
+    "rating": 6.1954,
     "bestPlayers": [
       4,
       5,
@@ -9920,7 +9920,7 @@
     "thumbnail": "https://cf.geekdo-images.com/5ClVKrQcLkzRdBGiEfjevQ__small/img/FJa46kpICy-6AF4n7W-v9ICP_yo=/fit-in/200x150/filters:strip_icc()/pic7073068.jpg",
     "type": "comp",
     "description": "The world's first dodgeball card game. Collect cards. Play your hand. Throw things at your friends. Throw Throw Burrito is what you get when you cross a card game with dodgeball. Try to collect matching sets of cards…",
-    "rank": 4011,
+    "rank": 4021,
     "mechanics": [
       "Real-Time",
       "Set Collection",
@@ -9947,7 +9947,7 @@
     "thumbnail": "https://cf.geekdo-images.com/UEH2fN9xIOUOpHzpGrdzbw__small/img/4x3qQhuZkhD4UzmfJ3qbERzpUCw=/fit-in/200x150/filters:strip_icc()/pic6936303.jpg",
     "type": "comp",
     "description": "Flags of all colors dance in the wind as Navirians converge to Trawl for the long-awaited Banner Festival. Generate the most profits for your trading house by selling goods, befriending the right suppliers, and making…",
-    "rank": 4062,
+    "rank": 4063,
     "mechanics": [
       "Area Majority / Influence",
       "Card Play Conflict Resolution",
@@ -9999,7 +9999,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.4737,
-    "rating": 7.70492,
+    "rating": 7.70476,
     "bestPlayers": [
       4
     ],
@@ -10036,14 +10036,14 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 2.1528,
-    "rating": 7.31499,
+    "rating": 7.31512,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/c_87h8o0AOrfCO3hxMjjrA__small/img/OPNd-zRznLHOLfNDIN8rdhSMHPM=/fit-in/200x150/filters:strip_icc()/pic2349732.jpg",
     "type": "comp",
     "description": "In Tiny Epic Galaxies each player controls a galactic empire, aiming to expand their influence by acquiring highly contested planets and increasing their cosmic armada. The game revolves around an innovative…",
-    "rank": 411,
+    "rank": 412,
     "mechanics": [
       "Action Retrieval",
       "Contracts",
@@ -10072,8 +10072,8 @@
     "minPlayers": 1,
     "maxPlayers": 6,
     "length": 60,
-    "weight": 2.0567,
-    "rating": 7.16601,
+    "weight": 2.0543,
+    "rating": 7.16582,
     "bestPlayers": [
       3
     ],
@@ -10108,7 +10108,7 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1,
-    "rating": 6.98866,
+    "rating": 7.00932,
     "bestPlayers": [
       6,
       7
@@ -10116,7 +10116,7 @@
     "thumbnail": "https://cf.geekdo-images.com/M9nicHhMX3YT9SrytCDvng__small/img/WTXuwBzv5qR1SVOacNg063dLJQo=/fit-in/200x150/filters:strip_icc()/pic9329638.jpg",
     "type": "teams",
     "description": "The alien invasion has begun, and humans are in a rush to escape Earth before it’s too late! The only problem is that aliens are disguised as humans! Our only hope is to weed out the aliens via the power of … multiple…",
-    "rank": 8555,
+    "rank": 8436,
     "mechanics": [
       "Hidden Roles",
       "Negotiation",
@@ -10138,7 +10138,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.8161,
-    "rating": 7.32267,
+    "rating": 7.32373,
     "bestPlayers": [
       3,
       4
@@ -10146,7 +10146,7 @@
     "thumbnail": "https://cf.geekdo-images.com/3GBPmFILs8upxBhdQIvwTA__small/img/1jM40AdYqOdA76UK6nghT_19emk=/fit-in/200x150/filters:strip_icc()/pic8143457.jpg",
     "type": "comp",
     "description": "Congratulations! Your architectural firm has been selected to renovate the city's downtown...but you're not the only ones. To pip your opponents at the post, you need to manage your resources and carefully plan your…",
-    "rank": 1413,
+    "rank": 1410,
     "mechanics": [
       "Kill Steal",
       "Open Drafting"
@@ -10162,8 +10162,8 @@
     "minPlayers": 2,
     "maxPlayers": 2,
     "length": 15,
-    "weight": 1.4911,
-    "rating": 7.8406,
+    "weight": 1.4933,
+    "rating": 7.84162,
     "bestPlayers": [
       2
     ],
@@ -10189,7 +10189,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.6262,
-    "rating": 7.74141,
+    "rating": 7.74135,
     "bestPlayers": [
       4,
       4
@@ -10217,14 +10217,14 @@
     "maxPlayers": 5,
     "length": 40,
     "weight": 1.5,
-    "rating": 7.38958,
+    "rating": 7.38526,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/JU9XtSxfKO-9bCmgscRh7g__small/img/zEq_IBoVZBgqC-XeM_Uf_Gjyfgs=/fit-in/200x150/filters:strip_icc()/pic9264698.jpg",
     "type": "comp",
     "description": "They thought we were crazy, but they’re the fools, I tell you. With the temporal transistors finally operational, we have the power to travel time - to past, present, future, and beyond. Oh, but the fuel must be managed…",
-    "rank": 6742,
+    "rank": 6708,
     "mechanics": [
       "Score-and-Reset Game",
       "Trick-taking"
@@ -10275,7 +10275,7 @@
     "maxPlayers": 6,
     "length": 15,
     "weight": 1.0772,
-    "rating": 7.37639,
+    "rating": 7.37597,
     "bestPlayers": [
       4,
       5
@@ -10314,7 +10314,7 @@
     "thumbnail": "https://cf.geekdo-images.com/mIbh2CK5zEYzJk5S0UomGg__small/img/GSrC-qK70ssasb4pSl35uJh45Hw=/fit-in/200x150/filters:strip_icc()/pic8898514.jpg",
     "type": "comp",
     "description": "In the 19th century, alchemy was regarded as an occult science—a blend of modern discoveries and ancient wisdom. Though the golden age of alchemy has long passed, the dream of bending the laws of nature and creating the…",
-    "rank": 5250,
+    "rank": 5252,
     "mechanics": [
       "Action Points",
       "Contracts",
@@ -10339,8 +10339,8 @@
     "minPlayers": 2,
     "maxPlayers": 8,
     "length": 20,
-    "weight": 1.2188,
-    "rating": 6.66805,
+    "weight": 1.2201,
+    "rating": 6.66803,
     "bestPlayers": [
       4,
       6
@@ -10348,7 +10348,7 @@
     "thumbnail": "https://cf.geekdo-images.com/2V3d4ryhxkS3RoPtDrvpUw__small/img/NWgNhoxUIF7Lmj1apRkZQhFL6NU=/fit-in/200x150/filters:strip_icc()/pic875761.jpg",
     "type": "comp",
     "description": "Tsuro is a beautifully simple game of laying a tile before your own token to continue its path on each turn. The goal is to keep your token on the board longer than anyone else's, but as the board fills up this becomes…",
-    "rank": 1279,
+    "rank": 1281,
     "mechanics": [
       "Hand Management",
       "Network and Route Building",
@@ -10368,7 +10368,7 @@
     "maxPlayers": 4,
     "length": 20,
     "weight": 2.5263,
-    "rating": 7.5871,
+    "rating": 7.58694,
     "bestPlayers": [
       1
     ],
@@ -10394,8 +10394,8 @@
     "minPlayers": 6,
     "maxPlayers": 30,
     "length": 20,
-    "weight": 1.4847,
-    "rating": 6.98274,
+    "weight": 1.4939,
+    "rating": 6.98275,
     "bestPlayers": [
       10,
       14,
@@ -10408,7 +10408,7 @@
     "thumbnail": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__small/img/L5WTzC1_QyuIddhi248RG5hYVvc=/fit-in/200x150/filters:strip_icc()/pic2335221.png",
     "type": "teams",
     "description": "In Two Rooms and a Boom – a social deduction/hidden role party game for six or more players – there are two teams: the Red Team and the Blue Team. The Blue Team has a President. The Red Team has a Bomber. Players are…",
-    "rank": 1245,
+    "rank": 1244,
     "mechanics": [
       "Acting",
       "Elapsed Real Time Ending",
@@ -10444,7 +10444,7 @@
     "thumbnail": "https://cf.geekdo-images.com/9xuEX32soPb7mAcPVG2M3w__small/img/AXnCa4lZTb2s4rMQ_B_eMO0Dp9Y=/fit-in/200x150/filters:strip_icc()/pic7125824.png",
     "type": "comp",
     "description": "Post independence from colonial rule, India had been left in shambles. It was the combined efforts of bureaucrats, politicians, and industrialists who worked together (and sometimes not so much together) to start a new…",
-    "rank": 5009,
+    "rank": 5010,
     "mechanics": [
       "Action / Event",
       "Auction / Bidding",
@@ -10470,7 +10470,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.2606,
-    "rating": 8.35726,
+    "rating": 8.3567,
     "bestPlayers": [
       2,
       3
@@ -10510,7 +10510,7 @@
     "thumbnail": "https://cf.geekdo-images.com/PoIvN70fNYdwgeaap0CKqw__small/img/Xl_EuD2T09pr31MuKlfvPzvaspU=/fit-in/200x150/filters:strip_icc()/pic1849390.jpg",
     "type": "teams",
     "description": "Your quiet little 16th century village has suddenly become infested with some very unfriendly werewolves...can you and the other villagers find them before they devour everyone? Ultimate Werewolf: Ultimate Edition is…",
-    "rank": 1710,
+    "rank": 1711,
     "mechanics": [
       "Hidden Roles",
       "Player Elimination",
@@ -10538,7 +10538,7 @@
     "maxPlayers": 2,
     "length": 60,
     "weight": 2.3486,
-    "rating": 7.7355,
+    "rating": 7.73533,
     "bestPlayers": [
       2,
       2
@@ -10570,7 +10570,7 @@
     "maxPlayers": 4,
     "length": 150,
     "weight": 3.5896,
-    "rating": 8.0374,
+    "rating": 8.03721,
     "bestPlayers": [
       2
     ],
@@ -10604,14 +10604,14 @@
     "maxPlayers": 6,
     "length": 60,
     "weight": 2.2453,
-    "rating": 7.56156,
+    "rating": 7.56086,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/biw1DYvUdQ4-ZgIOtUDqhQ__small/img/Nv2EPGFRbeOzcJ2ErbN6EsET5CU=/fit-in/200x150/filters:strip_icc()/pic4432319.jpg",
     "type": "coop",
     "description": "Unlock! Heroic Adventures features three \"escape room\" scenarios that you can play on your tabletop. Unlock! is a cooperative card game inspired by escape rooms that uses a simple system which allows you to search…",
-    "rank": 743,
+    "rank": 744,
     "mechanics": [
       "Cooperative Game",
       "Storytelling"
@@ -10640,7 +10640,7 @@
     "thumbnail": "https://cf.geekdo-images.com/yeucUd78uH0OcbX_7cyhyw__small/img/rVpZihtc_zLqaNZGHorc3AOM61E=/fit-in/200x150/filters:strip_icc()/pic6938102.jpg",
     "type": "comp",
     "description": "Got what it takes to deliver? Prove you’re the best mail carrier in town with USPS: The Great American Mail Race, a lightly strategic and family-friendly game packed with nostalgia. You now work for the beloved United…",
-    "rank": 7459,
+    "rank": 7463,
     "mechanics": [
       "Contracts",
       "End Game Bonuses",
@@ -10663,7 +10663,7 @@
     "maxPlayers": 6,
     "length": 40,
     "weight": 2.1818,
-    "rating": 6.63127,
+    "rating": 6.63486,
     "bestPlayers": [
       4,
       6
@@ -10671,7 +10671,7 @@
     "thumbnail": "https://cf.geekdo-images.com/bBhkr53AapZR_gSkt-lf5Q__small/img/E2_eIsJAyhVTVW8OSNzpr4XUodo=/fit-in/200x150/filters:strip_icc()/pic8439856.jpg",
     "type": "comp",
     "description": "In this bluffing game, players have hidden information about which casinos are corrupt. Take turns playing money tiles (two 2’s, two 4’s, one 5, one six, one seven) into the different casinos. When scoring a corrupt…",
-    "rank": 6727,
+    "rank": 6698,
     "mechanics": [
       "Auction: Multiple Lot",
       "Deduction",
@@ -10690,14 +10690,14 @@
     "maxPlayers": 6,
     "length": 20,
     "weight": 1.0435,
-    "rating": 6.67515,
+    "rating": 6.67507,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/EekcSlWY5dqasbMMm12aPg__small/img/CF_4dYqQYtKSt1y75E5zeTXqRdQ=/fit-in/200x150/filters:strip_icc()/pic8172467.jpg",
     "type": "comp",
     "description": "Grow the vegetables, raise the sale price, and make a fortune! Vegetable Stock, which debuted as Small Farmer, is a simple card game about vegetable economics. Each round, reveal one more card than the number of players…",
-    "rank": 2896,
+    "rank": 2897,
     "mechanics": [
       "Commodity Speculation",
       "Open Drafting"
@@ -10716,7 +10716,7 @@
     "maxPlayers": 5,
     "length": 60,
     "weight": 2.0663,
-    "rating": 7.24985,
+    "rating": 7.24966,
     "bestPlayers": [
       2,
       3
@@ -10748,7 +10748,7 @@
     "maxPlayers": 6,
     "length": 90,
     "weight": 2.8999,
-    "rating": 7.95021,
+    "rating": 7.95022,
     "bestPlayers": [
       3,
       4
@@ -10780,14 +10780,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.3704,
-    "rating": 7.13958,
+    "rating": 7.14074,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/a4fv53JLtFlpo7XjDsItPQ__small/img/urtarfT1n-8LsDXd22wkGLrkc0o=/fit-in/200x150/filters:strip_icc()/pic8896480.jpg",
     "type": "comp",
     "description": "In Vivo, each round starts by revealing a harmony type (Solo, Duet, Trio, Quartet). The harmony determines how many suits must be played in the trick—not being able to is considered playing “off-harmony,” making that…",
-    "rank": 3290,
+    "rank": 3277,
     "mechanics": [
       "Trick-taking"
     ],
@@ -10804,8 +10804,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 240,
-    "weight": 4.6349,
-    "rating": 8.49328,
+    "weight": 4.6353,
+    "rating": 8.4929,
     "bestPlayers": [
       1,
       3,
@@ -10841,14 +10841,14 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.8889,
-    "rating": 7.31715,
+    "rating": 7.32185,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/uSVXNr6eWn3vh2bQfVVLwA__small/img/T0VOw22vLDgvTs3l0-xrggwXMx4=/fit-in/200x150/filters:strip_icc()/pic8739904.jpg",
     "type": "comp",
     "description": "The Voynich manuscript, named after the bookseller who discovered it in 1912, is an enigma that has resisted human curiosity for over 600 years. Is it an otherworldly botanical treatise? A secret code of alchemists? Or…",
-    "rank": 3291,
+    "rank": 3271,
     "mechanics": [
       "Contracts",
       "Deck, Bag, and Pool Building",
@@ -10867,7 +10867,7 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 2.3212,
-    "rating": 7.81585,
+    "rating": 7.81574,
     "bestPlayers": [
       2,
       4
@@ -10900,8 +10900,8 @@
     "minPlayers": 2,
     "maxPlayers": 12,
     "length": 45,
-    "weight": 1.098,
-    "rating": 7.17696,
+    "weight": 1.0977,
+    "rating": 7.17679,
     "bestPlayers": [
       1,
       6,
@@ -10928,7 +10928,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.8034,
-    "rating": 7.75073,
+    "rating": 7.75047,
     "bestPlayers": [
       2
     ],
@@ -10972,7 +10972,7 @@
     "thumbnail": "https://cf.geekdo-images.com/Tu5hFjeX1-5EwnwjdNTaHg__small/img/y8At3p87JcNiUuHTiRIKgUvKOks=/fit-in/200x150/filters:strip_icc()/pic3060124.jpg",
     "type": "comp",
     "description": "The sun is shining in the Abysmal Woods where you’re strolling without a care in the world, your weapon at your belt, dreams of adventure in your head. On your path, you stop before a damaged dungeon door. It seems that…",
-    "rank": 2026,
+    "rank": 2027,
     "mechanics": [
       "Bids As Wagers",
       "Memory",
@@ -10994,7 +10994,7 @@
     "maxPlayers": 100,
     "length": 25,
     "weight": 1.8456,
-    "rating": 7.50146,
+    "rating": 7.5014,
     "bestPlayers": [
       3,
       4
@@ -11024,7 +11024,7 @@
     "maxPlayers": 10,
     "length": 10,
     "weight": 1.1458,
-    "rating": 7.09063,
+    "rating": 7.09068,
     "bestPlayers": [
       6,
       7
@@ -11032,7 +11032,7 @@
     "thumbnail": "https://cf.geekdo-images.com/4ngyBZXLLKIOdGuUHE7baw__small/img/gSGfC0ZMYbOXukqfdBBuxULmyJU=/fit-in/200x150/filters:strip_icc()/pic4415135.jpg",
     "type": "teams",
     "description": "In Werewords, players guess a secret word by asking \"yes\" or \"no\" questions. Figure out the magic word before time is up, and you win! However, one of the players is secretly a werewolf who is not only working against…",
-    "rank": 1035,
+    "rank": 1034,
     "mechanics": [
       "Hidden Roles",
       "Roles with Asymmetric Information",
@@ -11056,7 +11056,7 @@
     "maxPlayers": 6,
     "length": 45,
     "weight": 1.8889,
-    "rating": 6.95882,
+    "rating": 6.95894,
     "bestPlayers": [
       4,
       5
@@ -11107,8 +11107,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 80,
-    "weight": 3.0801,
-    "rating": 7.97589,
+    "weight": 3.08,
+    "rating": 7.97615,
     "bestPlayers": [
       3
     ],
@@ -11148,14 +11148,14 @@
     "maxPlayers": 5,
     "length": 40,
     "weight": 2,
-    "rating": 6.95254,
+    "rating": 6.93667,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/nk1cLm7wug4kGGiceqL4sQ__small/img/49ooTElxGaIdsOlSK7Ec6z3irJA=/fit-in/200x150/filters:strip_icc()/pic9496683.jpg",
     "type": "comp",
     "description": "The Wild Magic lives beyond our walls, untamed and ever-flowing. There, it gathers into sacred elemental pools protected by the Guardians. Channel this magic as it ebbs and flows from the elemental pools, through you,…",
-    "rank": 17000,
+    "rank": 16960,
     "mechanics": [
       "Hand Management",
       "Melding and Splaying",
@@ -11181,7 +11181,7 @@
     "thumbnail": "https://cf.geekdo-images.com/WX004-Z0fA065Fk7QDcAsA__small/img/ucs0OJM31SfPTZMqN1VWbni3Kbg=/fit-in/200x150/filters:strip_icc()/pic3983952.jpg",
     "type": "comp",
     "description": "The great evil has fallen, and has taken the capital with it. Where once there was a kingdom, there is now only the Wildlands. In a lawless fantasy world, you must band together for survival, treasure, or maybe even…",
-    "rank": 1286,
+    "rank": 1287,
     "mechanics": [
       "Area Movement",
       "Hand Management",
@@ -11203,8 +11203,8 @@
     "minPlayers": 2,
     "maxPlayers": 6,
     "length": 30,
-    "weight": 1.2121,
-    "rating": 7.45081,
+    "weight": 1.2353,
+    "rating": 7.4506,
     "bestPlayers": [
       4,
       5
@@ -11232,7 +11232,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.1022,
-    "rating": 7.68001,
+    "rating": 7.6803,
     "bestPlayers": [
       3
     ],
@@ -11263,7 +11263,7 @@
     "maxPlayers": 7,
     "length": 25,
     "weight": 1.2047,
-    "rating": 6.92524,
+    "rating": 6.92492,
     "bestPlayers": [
       6,
       7
@@ -11290,7 +11290,7 @@
     "maxPlayers": 5,
     "length": 125,
     "weight": 3.0523,
-    "rating": 8.02375,
+    "rating": 8.02369,
     "bestPlayers": [
       4,
       5
@@ -11320,8 +11320,8 @@
     "minPlayers": 1,
     "maxPlayers": 4,
     "length": 80,
-    "weight": 3.0235,
-    "rating": 8.01364,
+    "weight": 3.0267,
+    "rating": 8.01381,
     "bestPlayers": [
       2,
       3
@@ -11329,7 +11329,7 @@
     "thumbnail": "https://cf.geekdo-images.com/3ue_3La0WYopTSDER3shUA__small/img/4SreytxNoZL435EkTriKB08W5W0=/fit-in/200x150/filters:strip_icc()/pic8389014.jpg",
     "type": "comp",
     "description": "Welcome to the world full of fantastic creatures! You are an admirer, a creature enthusiast who will join the journey of forming the world’s leading creature reserve. To win Wondrous Creatures, you must create the most…",
-    "rank": 170,
+    "rank": 171,
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",
@@ -11352,15 +11352,15 @@
     "minPlayers": 2,
     "maxPlayers": 4,
     "length": 180,
-    "weight": 3.8487,
-    "rating": 8.10353,
+    "weight": 3.8497,
+    "rating": 8.10188,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/sE0K_85H5PmIBa2RWvmTwA__small/img/hAqsFOmwfQGE1eoDgH0qePwigvo=/fit-in/200x150/filters:strip_icc()/pic9162146.jpg",
     "type": "comp",
     "description": "The year is 2010, and the world is drastically changing. While the once-unrivaled influence of the United States is beginning to wane, other major powers are eagerly stepping onto the stage, ready to claim their piece…",
-    "rank": 819,
+    "rank": 817,
     "mechanics": [
       "Area Majority / Influence",
       "Automatic Resource Growth",
@@ -11392,7 +11392,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 2.8351,
-    "rating": 7.9292,
+    "rating": 7.92951,
     "bestPlayers": [
       3
     ],
@@ -11422,8 +11422,8 @@
     "minPlayers": 2,
     "maxPlayers": 10,
     "length": 30,
-    "weight": 1.1736,
-    "rating": 5.57376,
+    "weight": 1.1734,
+    "rating": 5.57395,
     "bestPlayers": [
       3,
       4
@@ -11455,7 +11455,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 3.2361,
-    "rating": 7.89243,
+    "rating": 7.89132,
     "bestPlayers": [
       4,
       5
@@ -11484,7 +11484,7 @@
     "maxPlayers": 2,
     "length": 60,
     "weight": 2.6178,
-    "rating": 7.7024,
+    "rating": 7.70243,
     "bestPlayers": [
       2
     ],
@@ -11509,7 +11509,7 @@
     "maxPlayers": 4,
     "length": 180,
     "weight": 4,
-    "rating": 8.00769,
+    "rating": 8.04444,
     "bestPlayers": [
       3,
       4
@@ -11517,7 +11517,7 @@
     "thumbnail": "https://cf.geekdo-images.com/JVCYZKUhzKDsXXowIQg66A__small/img/Kf0zJR-FJAxwkg1u-fG3AHcS5kQ=/fit-in/200x150/filters:strip_icc()/pic8495792.jpg",
     "type": "comp",
     "description": "Yinzi: Ming is a new edition of the original Yinzi — meaning \"silver\". Drawing on feedback from players, this version introduces updated artwork, refined graphic design, and completely revised rules to offer a fresh and…",
-    "rank": 15145,
+    "rank": 14698,
     "mechanics": [
       "Action Points",
       "Contracts",
@@ -11538,7 +11538,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 3.2759,
-    "rating": 7.78134,
+    "rating": 7.78141,
     "bestPlayers": [
       3
     ],
@@ -11569,7 +11569,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.8276,
-    "rating": 7.94565,
+    "rating": 7.94533,
     "bestPlayers": [
       3
     ],
@@ -11594,7 +11594,7 @@
     "maxPlayers": 7,
     "length": 40,
     "weight": 2.0893,
-    "rating": 7.42075,
+    "rating": 7.42089,
     "bestPlayers": [
       5
     ],
@@ -11634,7 +11634,7 @@
     "thumbnail": "https://cf.geekdo-images.com/ca2PfXoCzSTCfx7EQzcWyw__small/img/fW9JHiAKoDDVuoZInNQ87h-JC9A=/fit-in/200x150/filters:strip_icc()/pic4944148.jpg",
     "type": "comp",
     "description": "Cat Sudoku is a roll-and-write sudoku game for 1 to 6 players. In the game, players take turns to roll four dice and all players simultaneously write the numbers on their sudoku puzzle papers. Similar to traditional…",
-    "rank": 15787,
+    "rank": 15792,
     "mechanics": [
       "Dice Rolling",
       "Paper-and-Pencil",
@@ -11656,7 +11656,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2,
-    "rating": 7.34456,
+    "rating": 7.34108,
     "bestPlayers": [
       2,
       3,
@@ -11665,7 +11665,7 @@
     "thumbnail": "https://cf.geekdo-images.com/5bFdfIuP0vynKpiim9mQ0g__small/img/Okl5VQ6f539N3ExE8KdyIBsUq4A=/fit-in/200x150/filters:strip_icc()/pic9208306.png",
     "type": "comp",
     "description": "Create the most charming town at the foot of Mt Yotei, also known as Ezo Fuji, located in Hokkaido Japan ︎ Expand your land with limited manpower, win bids using potatoes, and develop your town. ︎ There are multiple…",
-    "rank": 7929,
+    "rank": 7801,
     "mechanics": [
       "Auction / Bidding",
       "Worker Placement"
@@ -11682,14 +11682,14 @@
     "maxPlayers": 4,
     "length": 75,
     "weight": 2,
-    "rating": 7.05204,
+    "rating": 7.05241,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/S39N_AX6rXD9f3XWFkGhMA__small/img/ZLWW_LNvxIcYbp3rebiFFOAqMuw=/fit-in/200x150/filters:strip_icc()/pic8923324.jpg",
     "type": "comp",
     "description": "You are the leader of a tribe whose people explore the fabled twelve rivers flowing from a mystical lake high in the mountains. Your goal? To find the magical coloured pearls that roll down the rivers in the current.…",
-    "rank": 3845,
+    "rank": 3837,
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",
@@ -11711,7 +11711,7 @@
     "maxPlayers": 5,
     "length": 30,
     "weight": 2.1111,
-    "rating": 7.06571,
+    "rating": 7.06399,
     "bestPlayers": [
       2,
       3,
@@ -11720,7 +11720,7 @@
     "thumbnail": "https://cf.geekdo-images.com/1rHgBNqf2jWuQn-31Af47A__small/img/s-OfQH75BhpfZ_pz1jcidZVYc_0=/fit-in/200x150/filters:strip_icc()/pic8014122.jpg",
     "type": "coop",
     "description": "AI Space Puzzle is a co-operative board game in which most players take on the role of people who have been evacuated from Earth on spaceships and one player performs as a distressed AI that has partially malfunctioned.…",
-    "rank": 4781,
+    "rank": 4784,
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -11742,7 +11742,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.1034,
-    "rating": 7.55776,
+    "rating": 7.55938,
     "bestPlayers": [
       3,
       4
@@ -11750,7 +11750,7 @@
     "thumbnail": "https://cf.geekdo-images.com/KY2AUIXtG-7ueuqlcJzX1w__small/img/MgG01q0MDBaoPHk2ep4OVn4wK5Y=/fit-in/200x150/filters:strip_icc()/pic9309401.jpg",
     "type": "comp",
     "description": "Eureka! Gold flows like an endless sea in the rich hills and forests of California, and countless would-be prospectors have flocked to the lush landscape to stake their claim and make their fortune. Gather your pickaxe…",
-    "rank": 3198,
+    "rank": 3189,
     "mechanics": [
       "Chaining",
       "Commodity Speculation",
@@ -11772,7 +11772,7 @@
     "maxPlayers": 4,
     "length": 90,
     "weight": 2.2523,
-    "rating": 7.69538,
+    "rating": 7.69613,
     "bestPlayers": [
       2,
       4
@@ -11804,7 +11804,7 @@
     "maxPlayers": 4,
     "length": 45,
     "weight": 1.9728,
-    "rating": 7.19338,
+    "rating": 7.19341,
     "bestPlayers": [
       3
     ],
@@ -11877,7 +11877,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 4.0774,
-    "rating": 8.3375,
+    "rating": 8.33763,
     "bestPlayers": [
       2
     ],
@@ -11914,7 +11914,7 @@
     "maxPlayers": 5,
     "length": 90,
     "weight": 2.8333,
-    "rating": 7.66061,
+    "rating": 7.65973,
     "bestPlayers": [
       3,
       4
@@ -11922,7 +11922,7 @@
     "thumbnail": "https://cf.geekdo-images.com/i2rtJevFq95NLPU-d0kDQQ__small/img/Pm6iPSNArVfL0LXf462qJnRBFgA=/fit-in/200x150/filters:strip_icc()/pic8650802.png",
     "type": "comp",
     "description": "You've always wanted to travel the world, and now you have a chance to do it for a living! A position has opened up at the most prestigious travel guide publisher, and you have four weeks in Europe to show that you are…",
-    "rank": 2450,
+    "rank": 2439,
     "mechanics": [
       "Area Majority / Influence",
       "End Game Bonuses",
@@ -11943,14 +11943,14 @@
     "maxPlayers": 4,
     "length": 100,
     "weight": 3,
-    "rating": 7.35987,
+    "rating": 7.36403,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/-U9k9Xp6HjBu5XtzQHgr2A__small/img/nD-8XUSl-nYLDBlXjkWa_ppK00k=/fit-in/200x150/filters:strip_icc()/pic9200434.jpg",
     "type": "comp",
     "description": "Step into a world where art defies gravity and stone becomes dream. Shape forms, balance light and nature, and bring to life the visionary style that redefined architecture. Antoni Gaud&iacute; was a visionary Catalan…",
-    "rank": 3423,
+    "rank": 3397,
     "mechanics": [
       "Highest-Lowest Scoring",
       "Rondel",
@@ -11965,14 +11965,14 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.2571,
-    "rating": 7.94471,
+    "rating": 7.94602,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__small/img/JZR-cr2Py9oXrbwmVjTXKIbVAfQ=/fit-in/200x150/filters:strip_icc()/pic9150899.png",
     "type": "comp",
     "description": "Bathed by the crystal-clear waters of Cabo de Gata and under the white light of Andalusia stands N&iacute;jar, a small town in the province of Almer&iacute;a, Spain, with a pottery tradition dating back to the Bronze…",
-    "rank": 4457,
+    "rank": 4447,
     "mechanics": [
       "Action Retrieval",
       "End Game Bonuses",
@@ -11995,14 +11995,14 @@
     "maxPlayers": 4,
     "length": 40,
     "weight": 1.8182,
-    "rating": 7.45565,
+    "rating": 7.45613,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/B0V2pKNNy32oC53CC9b0NA__small/img/68fnH1Ag4zYhNfApOylboJDpf60=/fit-in/200x150/filters:strip_icc()/pic8828234.jpg",
     "type": "comp",
     "description": "Rumble Nation — first released as 天下鳴動 (Tenka Meidou) — is an area control dice game. You are Warlords during the Sengoku Era, the Civil War. Aim for supremacy in Japan by contending for its 11 Castles. Three dice…",
-    "rank": 936,
+    "rank": 933,
     "mechanics": [
       "Area Majority / Influence",
       "Dice Rolling",
@@ -12023,7 +12023,7 @@
     "maxPlayers": 8,
     "length": 15,
     "weight": 1.1818,
-    "rating": 7.3574,
+    "rating": 7.35668,
     "bestPlayers": [
       4,
       6,
@@ -12054,7 +12054,7 @@
     "maxPlayers": 2,
     "length": 40,
     "weight": 2.2688,
-    "rating": 7.7237,
+    "rating": 7.72409,
     "bestPlayers": [
       2
     ],
@@ -12085,7 +12085,7 @@
     "maxPlayers": 5,
     "length": 45,
     "weight": 1.7388,
-    "rating": 6.90615,
+    "rating": 6.90609,
     "bestPlayers": [
       4
     ],
@@ -12114,7 +12114,7 @@
     "maxPlayers": 4,
     "length": 120,
     "weight": 3.1442,
-    "rating": 7.82245,
+    "rating": 7.82233,
     "bestPlayers": [
       4,
       4
@@ -12151,7 +12151,7 @@
     "thumbnail": "https://cf.geekdo-images.com/2XWD2pcIZYwU_t0VDBlbww__small/img/0RheOjo2tahhyOIirn3wdD_YzOE=/fit-in/200x150/filters:strip_icc()/pic5160283.jpg",
     "type": "comp",
     "description": "You have just started working at a Soviet watch factory that you've discovered used to be a World War II era munitions factory. You've been sent there to produce gears, which you can sell for money, but you also need…",
-    "rank": 7265,
+    "rank": 7268,
     "mechanics": [
       "Rondel",
       "Worker Placement"
@@ -12168,7 +12168,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.1364,
-    "rating": 7.83468,
+    "rating": 7.83407,
     "bestPlayers": [
       3,
       4
@@ -12176,7 +12176,7 @@
     "thumbnail": "https://cf.geekdo-images.com/b3uRj8YM62TwhJH9r6FCEA__small/img/MXuTWs4NFy3DAbQ-g9TffQPAwJo=/fit-in/200x150/filters:strip_icc()/pic9147311.png",
     "type": "comp",
     "description": "As a seafaring builder in ancient Greece, in For the Gods! you'll navigate the archipelago, constructing towering monuments to the gods and vying for control of sacred islands. For the Gods! is a tactical area majority…",
-    "rank": 3792,
+    "rank": 3767,
     "mechanics": [
       "Area Majority / Influence",
       "Deck, Bag, and Pool Building"
@@ -12193,7 +12193,7 @@
     "maxPlayers": 7,
     "length": 20,
     "weight": 1.1163,
-    "rating": 6.1396,
+    "rating": 6.13958,
     "bestPlayers": [
       5,
       6,
@@ -12225,7 +12225,7 @@
     "maxPlayers": 2,
     "length": 40,
     "weight": 0,
-    "rating": 8.25,
+    "rating": 8.26923,
     "bestPlayers": [
       2
     ],
@@ -12256,14 +12256,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.375,
-    "rating": 6.93278,
+    "rating": 6.92792,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/ZGmCO7QRrie9S1nMm8s83g__small/img/QCB1slMtX92BPzyvH9sshsz6bHs=/fit-in/200x150/filters:strip_icc()/pic9575321.png",
     "type": "comp",
     "description": "Railway Porters is a board game for 2 to 4 players. You play as a porter, placing luggage dice onto station boards. There are 6 different station boards, each with its own unique scoring system, so you'll need to think…",
-    "rank": 9670,
+    "rank": 9664,
     "mechanics": [
       "Dice Rolling",
       "Pattern Building"
@@ -12280,14 +12280,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 2.125,
-    "rating": 7.32904,
+    "rating": 7.32538,
     "bestPlayers": [
       3
     ],
     "thumbnail": "https://cf.geekdo-images.com/G6nCghq_RVkNuoVQM_2sEQ__small/img/va3ksfY4H9BMOWgAZZraX8LVILE=/fit-in/200x150/filters:strip_icc()/pic5051879.png",
     "type": "comp",
     "description": "Remember Our Trip is a board game in which players recreate a map of a city they visited together. After returning to your own country, you and the other players have gotten together to try to recall the map of either…",
-    "rank": 2711,
+    "rank": 2712,
     "mechanics": [
       "End Game Bonuses",
       "Grid Coverage",
@@ -12337,14 +12337,14 @@
     "maxPlayers": 2,
     "length": 20,
     "weight": 2,
-    "rating": 7.50499,
+    "rating": 7.50935,
     "bestPlayers": [
       2
     ],
     "thumbnail": "https://cf.geekdo-images.com/07-ppy6waPptXrqfV1i_Lw__small/img/pBHf8Jb5qOhP3Z4am2rEwVAZPEE=/fit-in/200x150/filters:strip_icc()/pic9370346.png",
     "type": "comp",
     "description": "The dicey waters of the Six-Sided Seas have tempted many pirates with the promise of riches and glory. Legends tell of several powerful treasures lurking amongst the isles...powerful enough to control everyone and…",
-    "rank": 7747,
+    "rank": 7676,
     "mechanics": [
       "Dice Rolling",
       "Push Your Luck",
@@ -12362,7 +12362,7 @@
     "maxPlayers": 4,
     "length": 60,
     "weight": 2.2556,
-    "rating": 7.09394,
+    "rating": 7.09414,
     "bestPlayers": [
       3,
       4
@@ -12390,14 +12390,14 @@
     "maxPlayers": 4,
     "length": 30,
     "weight": 1.5333,
-    "rating": 7.08142,
+    "rating": 7.07941,
     "bestPlayers": [
       4
     ],
     "thumbnail": "https://cf.geekdo-images.com/ZzBMyBm0gAAiER1LAXIYhA__small/img/AMI8VRA1LrVlsaKHIKS5IDXqaAc=/fit-in/200x150/filters:strip_icc()/pic9656891.jpg",
     "type": "comp",
     "description": "CATAN: On the Road builds on well-known CATAN mechanics with a fresh variation. Gameplay is driven by a deck of 120 cards. Players gather resources by drawing cards, construct developments from a common set of available…",
-    "rank": 3500,
+    "rank": 3490,
     "mechanics": [
       "Hand Management",
       "Income",
@@ -12417,7 +12417,7 @@
     "maxPlayers": 28,
     "length": 20,
     "weight": 1.0303,
-    "rating": 7.12637,
+    "rating": 7.12465,
     "bestPlayers": [
       4,
       5,
@@ -12428,7 +12428,7 @@
     "thumbnail": "https://cf.geekdo-images.com/ZW3pPCcG069GkXkk7HSHlg__small/img/2JKP8UaEY08sUHO5oLC4hvClSXU=/fit-in/200x150/filters:strip_icc()/pic9385115.jpg",
     "type": "comp",
     "description": "Flip 7 is back - With a Vengeance! All of the fun of the original game, plus new player interactions and special take-that cards! Flip over cards one by one without flipping the same number twice. Sound easy? Think…",
-    "rank": 1584,
+    "rank": 1582,
     "mechanics": [
       "Interrupts",
       "Push Your Luck",
@@ -12450,7 +12450,7 @@
     "maxPlayers": 6,
     "length": 30,
     "weight": 1.3552,
-    "rating": 6.30977,
+    "rating": 6.30978,
     "bestPlayers": [
       4,
       5,
@@ -12459,7 +12459,7 @@
     "thumbnail": "https://cf.geekdo-images.com/eIL4hvMb7ZPgizc7BZOh-g__small/img/sx0XxYqv0FtsIp-RoW-5C42sLOc=/fit-in/200x150/filters:strip_icc()/pic4994410.jpg",
     "type": "comp",
     "description": "In Scattergories, published in 1988 by Milton Bradley, each player fills out a category list with answers that begin with the same letter. If no other player matches your answers, you score points. The game is played in…",
-    "rank": 2783,
+    "rank": 2784,
     "mechanics": [
       "Dice Rolling",
       "Paper-and-Pencil"
